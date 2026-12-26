@@ -2,7 +2,7 @@ import type { Strings } from './index';
 
 export const app: Strings = {
   zh: {
-    'shell.title': '耗材实拍校准与 3D 打印配色 | 平面叠色、背光透色、侧壁混色',
+    'shell.title': '耗材实拍校准',
     'shell.github': 'GitHub 仓库',
     'shell.licenses': '关于与开源许可',
     'about.title': '关于 ChromaStack3D',
@@ -87,7 +87,7 @@ export const app: Strings = {
     'persist.notice.pictureFailed': '图片没能存下来，下次打开这个配方要重新上传',
   },
   en: {
-    'shell.title': 'Photo-based filament calibration for flat prints, backlit panels and 3D surfaces',
+    'shell.title': 'Photo-based filament calibration',
     'shell.github': 'GitHub repository',
     'shell.licenses': 'About & licenses',
     'about.title': 'About ChromaStack3D',

@@ -27,7 +27,7 @@ Each column shows one five-layer stack. Compare the **photo** in the middle with
 
 Both sets use front-lit [ChromaPrint3D](https://github.com/Neroued/ChromaPrint3D) PLA Basic photographs. The 56 stacks per board were excluded from the card fit. Backlit panels and sidewalls need separate print checks.
 
-<details>
+<details open>
 <summary>How the comparison works and where calibration missed</summary>
 
 Each board used five 0.08 mm layers over 0.80 mm of white. The three colored spools started with estimates from their color and transmission distance. White started with its built-in profile from the same dataset. The 45-patch fit updated all four profiles.
@@ -74,7 +74,7 @@ With four spools and six layers there are 4,096 possible sequences. Start with a
 3. Export the 3MF. In Bambu Studio, **open it as a project** to keep the material assignments, layer height and flushing settings.
 4. Slice and check the layer preview, wipe tower and AMS mapping before sending the job.
 
-<details>
+<details open>
 <summary>Printer profiles and limits</summary>
 
 - Built-in profiles cover A1 mini, A1, P1P, P1S, P2S, X1C, X1E, X2D, H2S, H2D and H2C. Nozzle options are 0.2, 0.4, 0.6 and 0.8 mm. Choose PLA or PETG.
@@ -98,7 +98,7 @@ On the vase below, each recipe has two previews. The top face depends on layer o
 
 ![A textured vase in the model preview](docs/mesh.webp)
 
-<details>
+<details open>
 <summary>How closely do the built-in profiles fit the original 192 samples?</summary>
 
 The plot compares predictions with 192 photographed patches from [ChromaPrint3D](https://github.com/Neroued/ChromaPrint3D). Each board contributes 64 stacks of five 0.08 mm layers over 0.80 mm of white PLA. The diagonal on the left indicates matching lightness. On the right, read up from a color error to see the fraction of patches at or below it.
