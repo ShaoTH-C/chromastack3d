@@ -225,7 +225,7 @@ function boxSurface(soup: Soup, W: number, H: number, heights: Float32Array, dx:
 function writeStl(tris: Float32Array, count: number): Uint8Array {
   const out = new Uint8Array(84 + count * 50);
   const dv = new DataView(out.buffer);
-  const header = 'chromastack heightmap STL';
+  const header = 'ChromaStack3D heightmap STL';
   for (let i = 0; i < header.length; i++) out[i] = header.charCodeAt(i);
   dv.setUint32(80, count, true);
   let off = 84;

@@ -7,7 +7,7 @@ import { Credits, GithubLink, ProjectFooter } from '../About';
 describe('project links', () => {
   it('links the named GitHub icon directly to the repository', () => {
     const link = renderToStaticMarkup(createElement(GithubLink));
-    expect(link).toContain('href="https://github.com/ShaoTH-C/chromastack"');
+    expect(link).toContain('href="https://github.com/ShaoTH-C/chromastack3d"');
     expect(link).toMatch(/aria-label="[^"]*GitHub/);
     expect(link).toContain('rel="noreferrer"');
   });

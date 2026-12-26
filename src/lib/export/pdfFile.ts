@@ -45,7 +45,7 @@ export function pdfFromPages(pages: PdfPage[], title: string): Uint8Array {
   object('/Type /Catalog /Pages 2 0 R');
   const pageId = (i: number) => 4 + i * 3;
   object(`/Type /Pages /Count ${pages.length} /Kids [${pages.map((_, i) => `${pageId(i)} 0 R`).join(' ')}]`);
-  object(`/Title <feff${utf16Hex(title)}> /Creator (Chromastack)`);
+  object(`/Title <feff${utf16Hex(title)}> /Creator (ChromaStack3D)`);
   pages.forEach((p, i) => {
     const id = pageId(i);
     object(

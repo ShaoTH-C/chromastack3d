@@ -90,7 +90,7 @@ export async function exportBackup(): Promise<void> {
   );
   const backup = buildBackup(s, { savedAt: now.getTime(), cards: printedCards(), pictures });
   const day = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
-  await hand(new File([JSON.stringify(backup)], `chromastack-backup-${day}.json`, { type: 'application/json' }));
+  await hand(new File([JSON.stringify(backup)], `chromastack3d-backup-${day}.json`, { type: 'application/json' }));
   if (leftOut > 0) toast(say('library.export.partial', { n: leftOut }), { variant: 'warn', duration: 6000 });
 }
 

@@ -47,7 +47,7 @@ export function SwatchPrintCard() {
         amsSlots,
         baseFilamentId,
         diameter,
-        name: `Chromastack ${targetHex}`,
+        name: `ChromaStack3D ${targetHex}`,
         printFlipped: settings.printFlipped,
         addWhiteTop: settings.addWhiteTop,
         whiteTopThickness: settings.whiteTopThickness,
@@ -55,7 +55,7 @@ export function SwatchPrintCard() {
         printer,
         material,
       });
-      const name = `chromastack_${targetHex.slice(1)}_${Math.round(diameter)}mm.3mf`;
+      const name = `chromastack3d_${targetHex.slice(1)}_${Math.round(diameter)}mm.3mf`;
       downloadBytes(bytes, name, THREE_MF_TYPE);
     });
 
@@ -97,7 +97,7 @@ export function SwatchPrintCard() {
           sheet={(lib) =>
             lib.swatchSheet({ plan, filaments: filamentMap, settings: shown, baseFilamentId, t }, layers, targetHex, diameter)
           }
-          name={`chromastack_${targetHex.slice(1)}.pdf`}
+          name={`chromastack3d_${targetHex.slice(1)}.pdf`}
           runner={runner}
           disabled={!ready}
         />

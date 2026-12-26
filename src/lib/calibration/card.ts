@@ -380,7 +380,7 @@ export function buildCard3mf(
     filaments: layout.spec.slots.map((id) => (id && filaments.get(id)) || null),
     footprint: { x0: 0, x1: layout.width, y0: 0, y1: layout.height },
   };
-  return { bytes: writeBambu3mf('Chromastack Calibration Card', parts, plan, { project }), plan };
+  return { bytes: writeBambu3mf('ChromaStack3D Calibration Card', parts, plan, { project }), plan };
 }
 
 export function cardEstimate(

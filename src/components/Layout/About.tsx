@@ -8,7 +8,7 @@ export function GithubLink() {
   const label = t('shell.github');
   return (
     <a
-      href="https://github.com/ShaoTH-C/chromastack"
+      href="https://github.com/ShaoTH-C/chromastack3d"
       target="_blank"
       rel="noreferrer"
       aria-label={label}

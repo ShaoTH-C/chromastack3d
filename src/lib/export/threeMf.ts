@@ -87,7 +87,7 @@ export function buildThreeMf(opts: ExportOptions): Uint8Array {
     filaments: slotFilaments(opts.amsSlots, opts.filaments),
     footprint: { x0: -radius, x1: radius, y0: -radius, y1: radius },
   };
-  return writeBambu3mf(opts.name ?? 'Chromastack Swatch', parts, plan, { project });
+  return writeBambu3mf(opts.name ?? 'ChromaStack3D Swatch', parts, plan, { project });
 }
 
 export function slotFilaments(
@@ -165,7 +165,7 @@ function addEntry(zip: Zip, name: string, fill: (write: XmlWrite) => void) {
 
 function writeModel(write: XmlWrite, title: string, parts: PackagePart[], move?: [number, number]) {
   // Studio skips project settings in files that aren't its own
-  const app = move ? 'BambuStudio-02.00.00.00' : 'Chromastack';
+  const app = move ? 'BambuStudio-02.00.00.00' : 'ChromaStack3D';
   const at = move ? ` transform="1 0 0 0 1 0 0 0 1 ${fmt(move[0])} ${fmt(move[1])} 0"` : '';
   write(`<?xml version="1.0" encoding="UTF-8"?>
 <model unit="millimeter" xml:lang="en-US"

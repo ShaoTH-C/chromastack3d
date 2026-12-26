@@ -1,6 +1,6 @@
 {
-  "name": "Chromastack",
-  "short_name": "Chromastack",
+  "name": "ChromaStack3D",
+  "short_name": "ChromaStack3D",
   "description": "拍照校准耗材，预测平面叠色、背光透色与 3D 模型侧壁混色。",
   "lang": "zh-CN",
   "start_url": "./",

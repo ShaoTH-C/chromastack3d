@@ -1,10 +1,10 @@
 {
-  "name": "chromastack",
+  "name": "chromastack3d",
   "private": true,
   "version": "1.0.0",
   "description": "Color prints from a few translucent spools on a Bambu AMS",
   "license": "MIT",
-  "repository": "github:ShaoTH-C/chromastack",
+  "repository": "github:ShaoTH-C/chromastack3d",
   "type": "module",
   "engines": {
     "node": "^20.19.0 || >=22.12.0"

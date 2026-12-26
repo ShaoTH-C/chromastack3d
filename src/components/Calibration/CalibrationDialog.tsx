@@ -101,7 +101,7 @@ export function CalibrationDialog({ onClose }: { onClose: () => void }) {
   const download = () => {
     if (!loaded || !canSave(t)) return;
     const { bytes } = buildCard3mf(layoutCard(loaded), filaments, printer, material);
-    downloadBytes(bytes, 'chromastack-calibration-card.3mf', 'model/3mf');
+    downloadBytes(bytes, 'chromastack3d-calibration-card.3mf', 'model/3mf');
     pickCard(loaded);
   };
 

@@ -75,7 +75,7 @@ export const filaments: Strings = {
     'library.import.left': '配方最多存 100 个，有 {n} 个没放进来',
     'library.import.added': '添加了 {n} 卷',
     'library.import.skipped': '跳过 {n} 卷',
-    'library.import.bad': '这个文件读不了。请选 Chromastack 备份或 HueForge 耗材库。',
+    'library.import.bad': '这个文件读不了。请选 ChromaStack3D 备份或 HueForge 耗材库。',
 
     'autopick.button': '自动选料',
     'autopick.title': '自动选料',
@@ -176,7 +176,7 @@ export const filaments: Strings = {
     'library.import.left': '{n} {n|recipe|recipes} left out, 100 is the limit',
     'library.import.added': 'Filaments added: {n}',
     'library.import.skipped': 'Skipped: {n}',
-    'library.import.bad': "This file can't be read. Choose a Chromastack backup or a HueForge filament library.",
+    'library.import.bad': "This file can't be read. Choose a ChromaStack3D backup or a HueForge filament library.",
 
     'autopick.button': 'Auto-pick',
     'autopick.title': 'Auto-pick',

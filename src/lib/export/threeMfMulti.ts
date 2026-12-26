@@ -161,7 +161,7 @@ export function buildMultiRegion3Mf(
   });
   const printed = parts.filter((_, p) => meshes[p].tris.length > 0);
   printed.sort((a, b) => a.extruder - b.extruder || Number(a.cap) - Number(b.cap));
-  return writeBambu3mf(opts.name ?? 'Chromastack Heightmap', printed, plan, {
+  return writeBambu3mf(opts.name ?? 'ChromaStack3D Heightmap', printed, plan, {
     thumbnailPng: opts.thumbnailPng,
     project: opts.printer && {
       printer: opts.printer,

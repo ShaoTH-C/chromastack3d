@@ -90,7 +90,7 @@ export const calibration: Strings = {
     'cal.open': 'Calibrate',
     'cal.title': 'Photo-based filament calibration',
     'cal.how': 'How can one card predict color in three settings?',
-    'cal.measure': 'Each patch has a known five-layer sequence. Chromastack compares its front-lit color with the nearby white border and skips patches with strong glare or shadows.',
+    'cal.measure': 'Each patch has a known five-layer sequence. ChromaStack3D compares its front-lit color with the nearby white border and skips patches with strong glare or shadows.',
     'cal.fit': 'The default model estimates how each spool absorbs and scatters red, green and blue light. It uses layer order for reflected color, transmitted light for backlit panels and the ratio of alternating layers for sidewalls.',
     'cal.review': 'A lower ΔE means a closer match to the photo. Choose which spools to update before selecting Apply.',
     'cal.step.print': 'Print',

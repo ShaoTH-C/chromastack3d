@@ -2,11 +2,11 @@
 
 <img src="public/icon-192.png" width="72" alt="">
 
-# Chromastack · Photo-based filament calibration
+# ChromaStack3D · Photo-based filament calibration
 
 Calibrate four spools from a photograph, preview color on flat prints, backlit panels and 3D sidewalls, then export a Bambu Studio 3MF project from your browser.
 
-[Open Chromastack](https://chromastack3d.com/) · [Calibration results](#what-calibration-changes) · [First print](#first-print) · [中文上手](#中文上手)
+[Open ChromaStack3D](https://chromastack3d.com/) · [Calibration results](#what-calibration-changes) · [First print](#first-print) · [中文上手](#中文上手)
 
 </div>
 
@@ -18,7 +18,7 @@ Calibrate four spools from a photograph, preview color on flat prints, backlit p
 2. Lay the card on white paper in even daylight. Photograph all four corner marks with the flash off. Import the photo and check any patches flagged for glare or shadows.
 3. Compare the photograph with the predicted colors. If a spool looks wrong, check its slot and whether it’s selected. Only checked spools update when you choose Apply.
 
-The four-spool card measures 115 × 60 mm. Each of the 45 patches has a known sequence of five layers. Chromastack compares each patch with the nearby white border, then fits a Kubelka-Munk model of how each filament absorbs and scatters red, green and blue light. A known colored PLA Basic spool helps the fit account for the camera’s contrast and saturation.
+The four-spool card measures 115 × 60 mm. Each of the 45 patches has a known sequence of five layers. ChromaStack3D compares each patch with the nearby white border, then fits a Kubelka-Munk model of how each filament absorbs and scatters red, green and blue light. A known colored PLA Basic spool helps the fit account for the camera’s contrast and saturation.
 
 The photo measures the front face. The same filament profiles drive three predictions.
 

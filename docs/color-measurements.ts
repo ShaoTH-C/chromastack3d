@@ -38,7 +38,7 @@ const series = boards.map(({ name, backing, baseMm, layerMm, stacks, filaments }
 
 const svg = [
   '<svg xmlns="http://www.w3.org/2000/svg" width="880" height="466" viewBox="0 0 880 466" role="img" aria-labelledby="title desc">',
-  '<title id="title">Chromastack color model fit on 192 photographed PLA Basic patches</title>',
+  '<title id="title">ChromaStack3D color model fit on 192 photographed PLA Basic patches</title>',
   '<desc id="desc">Lightness from the Kubelka–Munk model compared with photographs, and the cumulative distribution of CIEDE2000 color differences. Five 0.08 mm layers on a 0.80 mm white base. These patches come from the fitting data. Source ChromaPrint3D by Neroued, Apache-2.0.</desc>',
   '<rect width="880" height="466" fill="white"/>',
   '<g font-family="Arial, Helvetica, sans-serif" fill="#182632" font-size="15">',

@@ -53,7 +53,7 @@ export function MeshPrintCard() {
         { kind: 'mesh3mf', request, opts: { title: stem, printer, material, thumbnailPng } },
         { onProgress },
       );
-      downloadBytes(bytes, `chromastack_${stem}_${Math.round(heightMm)}mm.3mf`, THREE_MF_TYPE);
+      downloadBytes(bytes, `chromastack3d_${stem}_${Math.round(heightMm)}mm.3mf`, THREE_MF_TYPE);
     });
 
   return (

@@ -78,7 +78,7 @@ function useDocumentLang() {
   const lang = useAppStore((s) => s.lang);
   useEffect(() => {
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-    document.title = `Chromastack · ${translate(lang, 'shell.title')}`;
+    document.title = `ChromaStack3D · ${translate(lang, 'shell.title')}`;
   }, [lang]);
 }
 

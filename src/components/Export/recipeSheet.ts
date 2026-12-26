@@ -230,7 +230,7 @@ class Page {
 
 function heading(p: Page, sheet: Sheet, date: string): number {
   p.text(sheet.title, MARGIN, MARGIN + 18, { size: 21, bold: true });
-  p.text('Chromastack', W - MARGIN, MARGIN + 8, { size: 10, bold: true, align: 'right' });
+  p.text('ChromaStack3D', W - MARGIN, MARGIN + 8, { size: 10, bold: true, align: 'right' });
   p.text(date, W - MARGIN, MARGIN + 22, { size: 9, color: GREY, align: 'right' });
   p.line(MARGIN + 32);
   return MARGIN + 50;
@@ -344,5 +344,5 @@ export function sheetPages(sheet: Sheet, t: Translate, date = new Date()): { pag
     p.text(sheet.note, MARGIN, H - FOOT, { size: 8.5, color: GREY });
     if (pages.length > 1) p.text(`${i + 1} / ${pages.length}`, W - MARGIN, H - FOOT, { size: 8.5, color: GREY, align: 'right' });
   });
-  return { pages: pages.map((p) => p.pixels()), title: `Chromastack · ${sheet.title}` };
+  return { pages: pages.map((p) => p.pixels()), title: `ChromaStack3D · ${sheet.title}` };
 }

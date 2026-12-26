@@ -1,5 +1,5 @@
-Chromastack
-https://github.com/ShaoTH-C/chromastack
+ChromaStack3D
+https://github.com/ShaoTH-C/chromastack3d
 
 MIT License
 

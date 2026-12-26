@@ -47,7 +47,7 @@ function printJob(s: JobInput) {
       material: s.material,
     }),
   );
-  const stem = `chromastack_${colorRows(quantized.bins).length}colors_${s.physicalWidth}x${s.physicalHeight}mm`;
+  const stem = `chromastack3d_${colorRows(quantized.bins).length}colors_${s.physicalWidth}x${s.physicalHeight}mm`;
   return { batch, quantized, recipes, heightMap, plan, stem, shaped: hasShape(heightMap) };
 }
 
@@ -148,7 +148,7 @@ export function ImagePrintCard() {
           filaments: s.filamentMap,
           amsSlots: s.amsSlots,
           baseFilamentId: s.baseFilamentId,
-          name: 'Chromastack image',
+          name: 'ChromaStack3D image',
           thumbnailPng: await thumbnailOrWarn(heightMap, now.recipes, 512, t),
           printFlipped: s.settings.printFlipped,
           addWhiteTop: s.settings.addWhiteTop,
