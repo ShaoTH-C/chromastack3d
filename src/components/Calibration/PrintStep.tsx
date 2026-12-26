@@ -109,6 +109,14 @@ export function PrintStep({
           )}
           <PrinterSelect />
           {!printer && <p className="text-xs text-ink-400">{slicerText(plan, t)}</p>}
+          <details className="text-xs leading-relaxed text-ink-300">
+            <summary className="cursor-pointer text-accent-c">{t('cal.how')}</summary>
+            <div className="mt-2 space-y-2">
+              <p>{t('cal.measure')}</p>
+              <p>{t('cal.fit')}</p>
+              <p>{t('cal.review')}</p>
+            </div>
+          </details>
         </>
       )}
       <div className="flex flex-wrap justify-end gap-2 pt-1">

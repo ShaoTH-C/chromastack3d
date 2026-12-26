@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460" role="img" aria-labelledby="title desc">
+<title id="title">Color error before and after fitting the calibration card</title>
+<desc id="desc">Each dot represents a front-lit stack excluded from its 45-patch fit. Points below the diagonal improved.</desc>
+<rect width="920" height="460" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#183449">
+<g transform="translate(102 78)">
+<text y="-47" font-size="19" font-weight="bold">CMYW · 56 stacks</text>
+<text y="-20">Mean ΔE₀₀   9.83 → 2.81</text>
+<path d="M0 0v272M0 272h272" stroke="#dfe6ec"/>
+<text x="0" y="293" text-anchor="middle">0</text>
+<text x="-10" y="277" text-anchor="end">0</text>
+<path d="M45.33 0v272M0 226.67000000000002h272" stroke="#dfe6ec"/>
+<text x="45.33" y="293" text-anchor="middle">5</text>
+<text x="-10" y="231.67000000000002" text-anchor="end">5</text>
+<path d="M90.67 0v272M0 181.32999999999998h272" stroke="#dfe6ec"/>
+<text x="90.67" y="293" text-anchor="middle">10</text>
+<text x="-10" y="186.32999999999998" text-anchor="end">10</text>
+<path d="M136 0v272M0 136h272" stroke="#dfe6ec"/>
+<text x="136" y="293" text-anchor="middle">15</text>
+<text x="-10" y="141" text-anchor="end">15</text>
+<path d="M181.33 0v272M0 90.66999999999999h272" stroke="#dfe6ec"/>
+<text x="181.33" y="293" text-anchor="middle">20</text>
+<text x="-10" y="95.66999999999999" text-anchor="end">20</text>
+<path d="M226.67 0v272M0 45.33000000000001h272" stroke="#dfe6ec"/>
+<text x="226.67" y="293" text-anchor="middle">25</text>
+<text x="-10" y="50.33000000000001" text-anchor="end">25</text>
+<path d="M272 0v272M0 0h272" stroke="#dfe6ec"/>
+<text x="272" y="293" text-anchor="middle">30</text>
+<text x="-10" y="5" text-anchor="end">30</text>
+<rect width="272" height="272" fill="none" stroke="#183449"/>
+<path d="M0 272L272 0" stroke="#546979" stroke-width="1.4" stroke-dasharray="6 4"/>
+<g fill="#006aaa" fill-opacity=".74" stroke="#fff" stroke-width=".6"><circle cx="54.54" cy="252.59" r="4.1"/>
+<circle cx="104.25" cy="234.53" r="4.1"/>
+<circle cx="84.57" cy="258.84" r="4.1"/>
+<circle cx="114.56" cy="224.05" r="4.1"/>
+<circle cx="110.64" cy="236.26" r="4.1"/>
+<circle cx="77.01" cy="243.16" r="4.1"/>
+<circle cx="73.8" cy="228.06" r="4.1"/>
+<circle cx="28.51" cy="264.46" r="4.1"/>
+<circle cx="34.94" cy="247.46" r="4.1"/>
+<circle cx="36.48" cy="246.88" r="4.1"/>
+<circle cx="77.89" cy="241.9" r="4.1"/>
+<circle cx="92.36" cy="255.34" r="4.1"/>
+<circle cx="96.92" cy="240.62" r="4.1"/>
+<circle cx="134.8" cy="267.41" r="4.1"/>
+<circle cx="34.43" cy="263.56" r="4.1"/>
+<circle cx="99.68" cy="224.91" r="4.1"/>
+<circle cx="92.65" cy="237.81" r="4.1"/>
+<circle cx="67.72" cy="241.29" r="4.1"/>
+<circle cx="37.59" cy="249.87" r="4.1"/>
+<circle cx="89.88" cy="232.54" r="4.1"/>
+<circle cx="78.22" cy="244.67000000000002" r="4.1"/>
+<circle cx="61.94" cy="241.81" r="4.1"/>
+<circle cx="67.16" cy="242.63" r="4.1"/>
+<circle cx="58.88" cy="247.51" r="4.1"/>
+<circle cx="49.24" cy="235.57999999999998" r="4.1"/>
+<circle cx="43.12" cy="264.45" r="4.1"/>
+<circle cx="54.74" cy="244.7" r="4.1"/>
+<circle cx="48.06" cy="254.09" r="4.1"/>
+<circle cx="71.42" cy="239.13" r="4.1"/>
+<circle cx="74.32" cy="247.64" r="4.1"/>
+<circle cx="43.13" cy="249.8" r="4.1"/>
+<circle cx="102.84" cy="250.45" r="4.1"/>
+<circle cx="91.45" cy="246.21" r="4.1"/>
+<circle cx="91.06" cy="243.68" r="4.1"/>
+<circle cx="61.26" cy="257.33" r="4.1"/>
+<circle cx="134.08" cy="241.42000000000002" r="4.1"/>
+<circle cx="31.21" cy="250.81" r="4.1"/>
+<circle cx="31.72" cy="256.44" r="4.1"/>
+<circle cx="62.72" cy="258.87" r="4.1"/>
+<circle cx="113.99" cy="245.5" r="4.1"/>
+<circle cx="133.34" cy="256.27" r="4.1"/>
+<circle cx="93.88" cy="254.21" r="4.1"/>
+<circle cx="74.9" cy="253.96" r="4.1"/>
+<circle cx="137.16" cy="243.72" r="4.1"/>
+<circle cx="140.54" cy="244.48" r="4.1"/>
+<circle cx="179.2" cy="247.22" r="4.1"/>
+<circle cx="56.37" cy="249.07999999999998" r="4.1"/>
+<circle cx="156.91" cy="248.81" r="4.1"/>
+<circle cx="113.85" cy="232" r="4.1"/>
+<circle cx="189.12" cy="244.48" r="4.1"/>
+<circle cx="262.69" cy="248.99" r="4.1"/>
+<circle cx="202.05" cy="250.09" r="4.1"/>
+<circle cx="132.07" cy="240.13" r="4.1"/>
+<circle cx="58.34" cy="244.68" r="4.1"/>
+<circle cx="111.51" cy="241.66" r="4.1"/>
+<circle cx="33.71" cy="250.89" r="4.1"/></g>
+<text x="136" y="321" text-anchor="middle">Before calibration (ΔE₀₀)</text>
+<text transform="translate(-50 136) rotate(-90)" text-anchor="middle">After calibration (ΔE₀₀)</text>
+</g>
+<g transform="translate(555 78)">
+<text y="-47" font-size="19" font-weight="bold">RYBW · 56 stacks</text>
+<text y="-20">Mean ΔE₀₀   6.51 → 3.13</text>
+<path d="M0 0v272M0 272h272" stroke="#dfe6ec"/>
+<text x="0" y="293" text-anchor="middle">0</text>
+<text x="-10" y="277" text-anchor="end">0</text>
+<path d="M45.33 0v272M0 226.67000000000002h272" stroke="#dfe6ec"/>
+<text x="45.33" y="293" text-anchor="middle">5</text>
+<text x="-10" y="231.67000000000002" text-anchor="end">5</text>
+<path d="M90.67 0v272M0 181.32999999999998h272" stroke="#dfe6ec"/>
+<text x="90.67" y="293" text-anchor="middle">10</text>
+<text x="-10" y="186.32999999999998" text-anchor="end">10</text>
+<path d="M136 0v272M0 136h272" stroke="#dfe6ec"/>
+<text x="136" y="293" text-anchor="middle">15</text>
+<text x="-10" y="141" text-anchor="end">15</text>
+<path d="M181.33 0v272M0 90.66999999999999h272" stroke="#dfe6ec"/>
+<text x="181.33" y="293" text-anchor="middle">20</text>
+<text x="-10" y="95.66999999999999" text-anchor="end">20</text>
+<path d="M226.67 0v272M0 45.33000000000001h272" stroke="#dfe6ec"/>
+<text x="226.67" y="293" text-anchor="middle">25</text>
+<text x="-10" y="50.33000000000001" text-anchor="end">25</text>
+<path d="M272 0v272M0 0h272" stroke="#dfe6ec"/>
+<text x="272" y="293" text-anchor="middle">30</text>
+<text x="-10" y="5" text-anchor="end">30</text>
+<rect width="272" height="272" fill="none" stroke="#183449"/>
+<path d="M0 272L272 0" stroke="#546979" stroke-width="1.4" stroke-dasharray="6 4"/>
+<g fill="#bb4d13" fill-opacity=".74" stroke="#fff" stroke-width=".6"><circle cx="6.04" cy="257.29" r="4.1"/>
+<circle cx="8.41" cy="240.87" r="4.1"/>
+<circle cx="37.54" cy="244.63" r="4.1"/>
+<circle cx="22.52" cy="224.15" r="4.1"/>
+<circle cx="33.06" cy="208.92000000000002" r="4.1"/>
+<circle cx="24.68" cy="247" r="4.1"/>
+<circle cx="35.61" cy="220.94" r="4.1"/>
+<circle cx="38.78" cy="246.84" r="4.1"/>
+<circle cx="37.12" cy="246.02" r="4.1"/>
+<circle cx="41.11" cy="250.22" r="4.1"/>
+<circle cx="77.27" cy="218.4" r="4.1"/>
+<circle cx="30.48" cy="248.51" r="4.1"/>
+<circle cx="63.54" cy="241.75" r="4.1"/>
+<circle cx="64.18" cy="244.23" r="4.1"/>
+<circle cx="33.28" cy="242.17000000000002" r="4.1"/>
+<circle cx="24.02" cy="229.99" r="4.1"/>
+<circle cx="20.51" cy="229.71" r="4.1"/>
+<circle cx="22.5" cy="246.95" r="4.1"/>
+<circle cx="33.15" cy="240.8" r="4.1"/>
+<circle cx="22.36" cy="229.37" r="4.1"/>
+<circle cx="13.91" cy="233.81" r="4.1"/>
+<circle cx="26.5" cy="242.51" r="4.1"/>
+<circle cx="37.84" cy="249.6" r="4.1"/>
+<circle cx="42.92" cy="252.44" r="4.1"/>
+<circle cx="48.82" cy="248.15" r="4.1"/>
+<circle cx="77.48" cy="242.32999999999998" r="4.1"/>
+<circle cx="46.21" cy="254.59" r="4.1"/>
+<circle cx="41.15" cy="250.67000000000002" r="4.1"/>
+<circle cx="19.78" cy="235.6" r="4.1"/>
+<circle cx="25.61" cy="239.25" r="4.1"/>
+<circle cx="15.07" cy="243.29" r="4.1"/>
+<circle cx="53.05" cy="255.43" r="4.1"/>
+<circle cx="21.5" cy="231.16" r="4.1"/>
+<circle cx="27.36" cy="229.59" r="4.1"/>
+<circle cx="13.95" cy="237.97" r="4.1"/>
+<circle cx="57" cy="251.29" r="4.1"/>
+<circle cx="19.37" cy="236.51" r="4.1"/>
+<circle cx="25.31" cy="240.95" r="4.1"/>
+<circle cx="67.64" cy="257.88" r="4.1"/>
+<circle cx="41.61" cy="259.14" r="4.1"/>
+<circle cx="64.24" cy="253.16" r="4.1"/>
+<circle cx="48.98" cy="260.84" r="4.1"/>
+<circle cx="86.4" cy="242.84" r="4.1"/>
+<circle cx="146.85" cy="245.39" r="4.1"/>
+<circle cx="144.22" cy="256.29" r="4.1"/>
+<circle cx="116.39" cy="252.12" r="4.1"/>
+<circle cx="90.68" cy="262.63" r="4.1"/>
+<circle cx="253.84" cy="255" r="4.1"/>
+<circle cx="210.7" cy="243" r="4.1"/>
+<circle cx="155.07" cy="243.82" r="4.1"/>
+<circle cx="167.74" cy="228.61" r="4.1"/>
+<circle cx="149.01" cy="248.18" r="4.1"/>
+<circle cx="110.37" cy="229.35" r="4.1"/>
+<circle cx="67.51" cy="257.65" r="4.1"/>
+<circle cx="52.54" cy="253.89" r="4.1"/>
+<circle cx="45.06" cy="256.67" r="4.1"/></g>
+<text x="136" y="321" text-anchor="middle">Before calibration (ΔE₀₀)</text>
+<text transform="translate(-50 136) rotate(-90)" text-anchor="middle">After calibration (ΔE₀₀)</text>
+</g>
+<path d="M32 415H888" stroke="#c4d3dd"/>
+<text x="460" y="443" text-anchor="middle">Below the dashed line, calibration reduced error. Both sets use ChromaPrint3D PLA Basic photographs.</text>
+</g>
+</svg>

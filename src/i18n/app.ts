@@ -2,11 +2,13 @@ import type { Strings } from './index';
 
 export const app: Strings = {
   zh: {
-    'shell.tagline': '3D 打印叠色',
+    'shell.title': '耗材实拍校准与 3D 打印配色 | 平面叠色、背光透色、侧壁混色',
+    'shell.tagline': '耗材实拍校准 · 平面叠色、背光透色与 3D 侧壁混色',
+    'shell.tagline.short': '耗材实拍校准',
     'shell.github': 'GitHub 仓库',
     'shell.licenses': '关于与开源许可',
     'about.title': '关于 Chromastack',
-    'about.summary': '用 AMS 的 4 卷耗材为色卡、图片和 3D 模型叠色，导出 Bambu Studio 的 3MF 工程。',
+    'about.summary': '打印一张校准卡，拍照测出各层叠在一起的颜色。Chromastack 用这张照片估算每卷耗材的吸收和散射特性，预测平面图、背光灯片和 3D 模型侧壁的颜色，并导出 Bambu Studio 3MF 工程。',
     'about.credits': '开源依赖与数据',
     'about.interface': '界面',
     'about.preview': '3D 预览',
@@ -87,11 +89,13 @@ export const app: Strings = {
     'persist.notice.pictureFailed': '图片没能存下来，下次打开这个配方要重新上传',
   },
   en: {
-    'shell.tagline': 'Layered color for 3D printing',
+    'shell.title': 'Photo-based filament calibration for flat prints, backlit panels and 3D surfaces',
+    'shell.tagline': 'Photo calibration · Flat prints, backlit panels and 3D walls',
+    'shell.tagline.short': 'Photo calibration',
     'shell.github': 'GitHub repository',
     'shell.licenses': 'About & licenses',
     'about.title': 'About Chromastack',
-    'about.summary': 'Layer four AMS filaments for swatches, images and 3D models. Export a 3MF project for Bambu Studio.',
+    'about.summary': 'Photograph a printed calibration card to estimate how each filament absorbs and scatters light. Chromastack uses those profiles to predict color on flat prints, backlit panels and 3D sidewalls, then exports a Bambu Studio 3MF project.',
     'about.credits': 'Open source libraries and data',
     'about.interface': 'Interface',
     'about.preview': '3D preview',

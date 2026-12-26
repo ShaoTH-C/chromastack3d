@@ -9,6 +9,7 @@ import {
   Moon,
   Printer,
   RotateCcw,
+  ScanLine,
   SlidersHorizontal,
   Sun,
   Upload,
@@ -57,7 +58,7 @@ const working = (s: AppState) =>
 
 const resultOf = (s: AppState) => (s.mode === 'image' ? s.batch : s.mode === 'mesh' ? s.meshPlan : s.recipe);
 
-export function AppShell(panes: Record<Pane, ReactNode>) {
+export function AppShell({ onCalibrate, ...panes }: Record<Pane, ReactNode> & { onCalibrate: () => void }) {
   const t = useT();
   const [pane, setPane] = useState<Pane>('preview');
   const desktop = useSyncExternalStore(subscribeViewport, isDesktopViewport);
@@ -84,7 +85,7 @@ export function AppShell(panes: Record<Pane, ReactNode>) {
   // Panes stay mounted so dialogs and typed values survive
   return (
     <div className="min-h-screen flex flex-col">
-      <TopBar desktop={desktop} />
+      <TopBar desktop={desktop} onCalibrate={onCalibrate} />
       <main className={desktop ? DESKTOP_GRID : 'flex-1 px-3 py-3'}>
         {PANES.map(({ id }) => (
           <div
@@ -138,7 +139,7 @@ export function AppShell(panes: Record<Pane, ReactNode>) {
   );
 }
 
-function TopBar({ desktop }: { desktop: boolean }) {
+function TopBar({ desktop, onCalibrate }: { desktop: boolean; onCalibrate: () => void }) {
   const resetAll = useAppStore((s) => s.resetAll);
   const advancedMode = useAppStore((s) => s.advancedMode);
   const setAdvancedMode = useAppStore((s) => s.setAdvancedMode);
@@ -171,8 +172,23 @@ function TopBar({ desktop }: { desktop: boolean }) {
             </div>
           </div>
           <div className="flex flex-col leading-tight min-w-0">
-            <span className="text-xs min-[400px]:text-sm font-semibold text-white truncate">Chromastack</span>
-            <span className="hidden xl:block text-[11px] text-ink-400 whitespace-nowrap">{t('shell.tagline')}</span>
+            <h1 className="text-xs min-[400px]:text-sm font-semibold text-white truncate">Chromastack</h1>
+            {desktop ? (
+              <>
+                <span className="hidden xl:block text-[11px] text-ink-300 whitespace-nowrap">{t('shell.tagline')}</span>
+                <span className="xl:hidden text-[11px] text-ink-300">{t('shell.tagline.short')}</span>
+              </>
+            ) : (
+              <button
+                type="button"
+                aria-haspopup="dialog"
+                onClick={onCalibrate}
+                className="flex items-center self-start gap-1 text-[11px] font-medium text-accent-c min-h-6 -mb-1"
+              >
+                <ScanLine className="h-3 w-3" />
+                {t('cal.open')}
+              </button>
+            )}
           </div>
         </div>
         {desktop && <ModeToggle />}

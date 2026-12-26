@@ -2,8 +2,12 @@ import type { Strings } from './index';
 
 export const calibration: Strings = {
   zh: {
-    'cal.open': '校准',
-    'cal.title': '耗材校准',
+    'cal.open': '拍照校准',
+    'cal.title': '耗材实拍校准',
+    'cal.how': '一次校准如何用于三种叠色？',
+    'cal.measure': '每个色块按预设顺序打印五层。软件读取正面光下拍摄的照片，用色块旁的白边校正光照，跳过反光或阴影明显的格子。',
+    'cal.fit': '默认光学模型用这些颜色估算每卷耗材对红、绿、蓝光的吸收和散射，再按层序计算平面反射色，按透过的光计算背光色，按交替层的比例估算侧壁混色。',
+    'cal.review': '结果页的 ΔE 表示预测色和照片的差距，越小越接近。只有勾选的耗材会在点击「应用」后更新。',
     'cal.step.print': '打印',
     'cal.step.photo': '拍照',
     'cal.step.result': '结果',
@@ -84,7 +88,11 @@ export const calibration: Strings = {
   },
   en: {
     'cal.open': 'Calibrate',
-    'cal.title': 'Filament calibration',
+    'cal.title': 'Photo-based filament calibration',
+    'cal.how': 'How can one card predict color in three settings?',
+    'cal.measure': 'Each patch has a known five-layer sequence. Chromastack compares its front-lit color with the nearby white border and skips patches with strong glare or shadows.',
+    'cal.fit': 'The default model estimates how each spool absorbs and scatters red, green and blue light. It uses layer order for reflected color, transmitted light for backlit panels and the ratio of alternating layers for sidewalls.',
+    'cal.review': 'A lower ΔE means a closer match to the photo. Choose which spools to update before selecting Apply.',
     'cal.step.print': 'Print',
     'cal.step.photo': 'Photo',
     'cal.step.result': 'Result',

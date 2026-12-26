@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, type ComponentType } from 'react';
+import { lazy, Suspense, useEffect, useState, type ComponentType } from 'react';
 import { AppShell } from './components/Layout/AppShell';
 import { DropHint } from './components/Layout/DropHint';
 import { ErrorBoundary } from './components/Layout/ErrorBoundary';
@@ -22,6 +22,9 @@ import { translate, useT } from './i18n';
 
 const named = <K extends string>(p: Promise<Record<K, ComponentType>>, k: K) =>
   p.then((m) => ({ default: m[k] }));
+const CalibrationDialog = lazy(() =>
+  import('./components/Calibration/CalibrationDialog').then((m) => ({ default: m.CalibrationDialog })),
+);
 const TargetColorCard = lazy(() =>
   named(import('./components/TargetColor/TargetColorCard'), 'TargetColorCard'),
 );
@@ -75,7 +78,7 @@ function useDocumentLang() {
   const lang = useAppStore((s) => s.lang);
   useEffect(() => {
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-    document.title = `Chromastack · ${translate(lang, 'shell.tagline')}`;
+    document.title = `Chromastack · ${translate(lang, 'shell.title')}`;
   }, [lang]);
 }
 
@@ -90,6 +93,8 @@ export default function App() {
   useImagePipeline();
   usePersistNotice();
   useOpenWork();
+  const [calibrating, setCalibrating] = useState(false);
+  const openCalibration = () => setCalibrating(true);
   const mode = useAppStore((s) => s.mode);
   const advancedMode = useAppStore((s) => s.advancedMode);
   const gridReady = useAppStore((s) => s.quantized !== null);
@@ -102,6 +107,7 @@ export default function App() {
       <ToastContainer />
       <DropHint />
       <AppShell
+        onCalibrate={openCalibration}
         input={
           <>
             <ErrorBoundary key={mode}>
@@ -109,7 +115,7 @@ export default function App() {
                 {mode === 'swatch' ? <TargetColorCard /> : mode === 'image' ? <UploadCard /> : <MeshUploadCard />}
               </Suspense>
             </ErrorBoundary>
-            <AMSPanel />
+            <AMSPanel onCalibrate={openCalibration} />
           </>
         }
         preview={
@@ -171,6 +177,11 @@ export default function App() {
           </>
         }
       />
+      {calibrating && (
+        <Suspense fallback={null}>
+          <CalibrationDialog onClose={() => setCalibrating(false)} />
+        </Suspense>
+      )}
     </>
   );
 }

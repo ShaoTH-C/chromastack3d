@@ -2,33 +2,57 @@
 
 <img src="public/icon-192.png" width="72" alt="">
 
-# Chromastack
+# Chromastack · Photo-based filament calibration
 
-**Four spools. 4,096 ways to stack six layers.**
+Calibrate four spools from a photograph, preview color on flat prints, backlit panels and 3D sidewalls, then export a Bambu Studio 3MF project from your browser.
 
-Turn a photo, a color swatch or a textured 3D model into a Bambu Studio project in your browser.
+[Open Chromastack](https://chromastack3d.com/) · [Calibration results](#what-calibration-changes) · [First print](#first-print) · [中文上手](#中文上手)
 
-[![ci](https://github.com/ShaoTH-C/chromastack/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaoTH-C/chromastack/actions/workflows/ci.yml)
-[![license](https://img.shields.io/github/license/ShaoTH-C/chromastack)](LICENSE)
+</div>
 
-[Open Chromastack](https://chromastack3d.com/) · [First print](#first-print) · [Color model](#why-layer-order-matters) · [Measurements](#checking-the-color-model) · [中文上手](#中文上手)
+![A printed card provides the color samples for reflection, transmission and sidewall predictions.](docs/calibration.svg)
+
+## Calibrate your spools
+
+1. Select Calibrate in the AMS panel or the mobile header. Print the card with a white base and three distinct colors. Keep the same slot order throughout.
+2. Lay the card on white paper in even daylight. Photograph all four corner marks with the flash off. Import the photo and check any patches flagged for glare or shadows.
+3. Compare the photograph with the predicted colors. If a spool looks wrong, check its slot and whether it’s selected. Only checked spools update when you choose Apply.
+
+The four-spool card measures 115 × 60 mm. Each of the 45 patches has a known sequence of five layers. Chromastack compares each patch with the nearby white border, then fits a Kubelka-Munk model of how each filament absorbs and scatters red, green and blue light. A known colored PLA Basic spool helps the fit account for the camera’s contrast and saturation.
+
+The photo measures the front face. The same filament profiles drive three predictions.
+
+| Print | How color is calculated |
+| --- | --- |
+| Flat print or relief | Light passes through the top layers, reflects off the material below and returns through the stack. |
+| Backlit panel | The solver estimates how much light passes through the stack relative to a white base. It can vary the backing thickness to adjust brightness. |
+| 3D model | Top faces use the flat-print model. Sidewalls use a repeating sequence of up to six layers, mixing optical coefficients in proportion to each filament’s share. |
+
+## What calibration changes
+
+This comparison uses two [ChromaPrint3D](https://github.com/Neroued/ChromaPrint3D) PLA Basic boards with a 0.80 mm white base. White started with its built-in profile from the same dataset. The three colors started with estimates from their color and transmission distance. The fit updated all four profiles.
+
+For each board, 45 stacks went into the fit. Eight of the 64 reference stacks also appeared on the calibration card. The plot shows the other 56. Each dot compares one stack before and after fitting. Lower ΔE₀₀ means a closer match to the photograph.
+
+![Mean front-lit color error fell from 9.83 to 2.81 for cyan, magenta, yellow and white, and from 6.51 to 3.13 for red, yellow, blue and white.](docs/calibration-errors.svg)
+
+| Filaments | Mean ΔE₀₀ before | Mean ΔE₀₀ after |
+| --- | ---: | ---: |
+| Cyan, magenta, yellow, white | 9.83 | 2.81 |
+| Red, yellow, blue, white | 6.51 | 3.13 |
+
+Error fell for all 56 CMYW stacks and for 36 of the 56 RYBW stacks. These figures describe front-lit samples from the same dataset. For a new material, a lamp or a curved wall, check a small print under the intended lighting.
+
+[Calibration observations](src/lib/calibration/__tests__/fixtures/card-stacks.json) · [Reference stacks](src/lib/color/__tests__/fixtures/pla-basic-stacks.json) · [Reproduce the figures](docs/calibration.ts)
+
+## From a photograph to a print
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/demo-light.webp">
   <img src="docs/demo.webp" width="900" alt="Compare a photograph with the predicted print, adjust the relief and rotate the result in 3D.">
 </picture>
 
-</div>
-
-A thin layer of filament lets some of the color underneath show through. Chromastack works backwards from the color you want to the order and thickness of the layers you can print. With four choices at each of six layers, the search covers 4⁶ ordered stacks. Several stacks can look alike.
-
-| Start with | What you can do |
-| --- | --- |
-| **A photo** | Crop, remove the background, choose four spools automatically and compare the original with a flat print, relief or backlit panel. Replace individual colors before slicing. |
-| **A color** | Enter a target or look up a color reference. Print a test disc, save the recipe, share a link or export a PDF. |
-| **A model** | Use textures or vertex colors from GLB, 3MF, OBJ, STL or PLY. Drop a folder or ZIP to keep external textures with the mesh. |
-
-Images and geometry stay in the browser. Once the site finishes caching its assets, you can work offline.
+With four spools and six layers there are 4,096 possible sequences. Start with a photo, a target color or a textured model. You can replace colors, save recipes, share links and export a PDF. Images and geometry stay in the browser. Once the site finishes caching its assets, you can work offline.
 
 ## First print
 
@@ -47,7 +71,7 @@ Images and geometry stay in the browser. Once the site finishes caching its asse
 - Built-in profiles cover A1 mini, A1, P1P, P1S, P2S, X1C, X1E, X2D, H2S, H2D and H2C. Nozzle options are 0.2, 0.4, 0.6 and 0.8 mm. Choose PLA or PETG.
 - With other printers, check the filament order and layer settings in your slicer.
 - Recipes use up to four slots. Thin features may merge into a neighboring color at the selected nozzle width.
-- Model import accepts up to one million triangles. KTX2 textures are unsupported.
+- GLB, 3MF, OBJ, STL and PLY models can have up to one million triangles. Drop a folder or ZIP to include textures. KTX2 textures are unsupported.
 
 </details>
 
@@ -57,29 +81,22 @@ Two layers each of magenta, cyan and yellow can give you an olive green or a mut
 
 ![From calibrated filament profiles to a 3MF. Reversing MMCCYY to YYCCMM changes the predicted face from #829C3D to #9B5580.](docs/stack-order.svg)
 
-For a **top surface**, the Kubelka-Munk model tracks absorption and scattering in each RGB channel from the base up. For a 4,096-entry image palette search, the default shortlist contains 77 candidates per target. The final score combines CIEDE2000 color difference with penalties for hue shifts, extra layers and filament bands.
-
-For a **side wall**, you see the edges of the layers. Chromastack alternates filaments across successive heights to mix color at viewing distance. It keeps the original mesh and adds slicer modifiers for the material assignments.
+The image solver ranks a shortlist of candidate stacks using CIEDE2000 color difference, hue shifts and the number of layers and filament bands. For a model, it keeps the original mesh and adds slicer modifiers for the material assignments.
 
 ![A textured vase in the model preview](docs/mesh.webp)
 
-## Calibrate your spools
+<details>
+<summary>How closely do the built-in profiles fit the original 192 samples?</summary>
 
-Start with the built-in PLA Basic profiles or measure your own spools. For a new set, keep one known colored PLA Basic spool on the card to help separate camera tint from filament color.
-
-1. Print the 45-patch calibration card. Keep the slot order unchanged.
-2. Lay the card on white paper in even daylight. Photograph it from above with the flash off.
-3. Import the photo, review the fit and apply it to your filament library. Print a small swatch before committing to a large piece.
-
-## Checking the color model
-
-The plot compares predictions with **192 photographed patches** from [ChromaPrint3D](https://github.com/Neroued/ChromaPrint3D). Each board contributes 64 stacks of five 0.08 mm layers over 0.80 mm of white PLA. The diagonal on the left indicates matching lightness. On the right, read up from a color error to see the fraction of patches at or below it.
+The plot compares predictions with 192 photographed patches from [ChromaPrint3D](https://github.com/Neroued/ChromaPrint3D). Each board contributes 64 stacks of five 0.08 mm layers over 0.80 mm of white PLA. The diagonal on the left indicates matching lightness. On the right, read up from a color error to see the fraction of patches at or below it.
 
 ![Photographed versus predicted lightness and cumulative CIEDE2000 error for three PLA Basic calibration boards](docs/color-measurements.svg)
 
-Mean ΔE₀₀ was **2.37** for CMYW, **2.90** for RYBW and **4.43** for the eight-color reference board. The boards contributed to the model fit, so these values describe agreement with the fitting data. They do not measure accuracy on a new spool or printer.
+Mean ΔE₀₀ was 2.37 for CMYW, 2.90 for RYBW and 4.43 for the eight-color reference board. The boards contributed to the model fit, so these values describe agreement with the fitting data. They do not measure accuracy on a new spool or printer.
 
 [Measurement data](src/lib/color/__tests__/fixtures/pla-basic-stacks.json) · [Plot source](docs/color-measurements.ts)
+
+</details>
 
 ## Run locally
 
@@ -90,15 +107,17 @@ npm ci
 npm run dev
 ```
 
-Open [localhost:5173](http://localhost:5173). Run `npm test` for the test suite and `npm run build` to type-check and build the static site in `dist/`. Recreate the chart with `npm exec --offline -- jiti docs/color-measurements.ts`.
+Open [localhost:5173](http://localhost:5173). Run `npm test` for the test suite and `npm run build` to type-check and build the static site in `dist/`. Recreate the calibration diagram and comparison with `npm exec --offline -- jiti docs/calibration.ts`. The separate stock-profile plot uses `npm exec --offline -- jiti docs/color-measurements.ts`.
 
 The [architecture notes](ARCHITECTURE.md) cover the worker boundaries, color solver and export formats.
 
 ## 中文上手
 
-打开[网页版](https://chromastack3d.com/)，在「图片叠色」里选热气球。选好打印机、喷嘴和材料，按 AMS 槽位核对四卷耗材。拖动分割线对比原图和预测效果。导出 3MF 后，在 Bambu Studio 里选「按项目打开」，切片后检查换料顺序和擦拭塔。
+在[网页版](https://chromastack3d.com/)的「AMS 耗材」里点「拍照校准」，手机上可直接点左上角的同名按钮。用白色底料和三卷不同的彩色耗材打印 45 格校准卡。把卡平放在白纸上，关闭闪光灯，在均匀自然光下拍全四个角标。
 
-换了耗材，先打印 45 格校准卡。把卡平放在白纸上，用均匀自然光从正面拍照，关闭闪光灯。导入照片，检查结果再应用。大图开打前，建议先用「色卡反推」打一个小样。
+软件用每格旁的白边校正光照，估算每卷耗材在红、绿、蓝三个通道的吸收和散射。平面图看逐层反射，背光灯片看透过的光，3D 模型侧壁看不同耗材交替出现的比例。照片直接测到的是正面反射色，后两种效果由模型推算。
+
+核对校准前后的色差和每卷耗材的勾选状态，点「应用」。选热气球示例，拖动分割线对比原图和打印预览。导出 3MF 后，在 Bambu Studio 里选「按项目打开」，切片后检查换料顺序和擦拭塔。
 
 ## Credits and license
 

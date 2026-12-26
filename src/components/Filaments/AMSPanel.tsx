@@ -14,13 +14,10 @@ import { SpoolEditor } from './SpoolEditor';
 const LibraryManager = lazy(() =>
   import('./LibraryManager').then((m) => ({ default: m.LibraryManager })),
 );
-const CalibrationDialog = lazy(() =>
-  import('../Calibration/CalibrationDialog').then((m) => ({ default: m.CalibrationDialog })),
-);
 
 type Place = number | 'base';
 
-export function AMSPanel() {
+export function AMSPanel({ onCalibrate }: { onCalibrate: () => void }) {
   const t = useT();
   const slots = useAppStore((s) => s.amsSlots);
   const filaments = useAppStore((s) => s.filaments);
@@ -34,7 +31,6 @@ export function AMSPanel() {
   const [pickerFor, setPickerFor] = useState<Place | null>(null);
   const [editFor, setEditFor] = useState<string | null>(null);
   const [library, setLibrary] = useState<{ addTo?: Place } | null>(null);
-  const [calibrating, setCalibrating] = useState(false);
   const baseSliderId = useId();
 
   const map = useMemo(() => {
@@ -72,7 +68,12 @@ export function AMSPanel() {
       <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
         <h2 className="h-section">{t('ams.header')}</h2>
         <div className="flex items-center gap-1.5">
-          <button type="button" className={headerButton} onClick={() => setCalibrating(true)}>
+          <button
+            type="button"
+            className="text-[11px] font-semibold text-accent-c inline-flex items-center gap-1 rounded-md bg-accent-c/10 hover:bg-accent-c/20 px-2 py-1 transition"
+            aria-haspopup="dialog"
+            onClick={onCalibrate}
+          >
             <ScanLine className="h-3 w-3" />
             {t('cal.open')}
           </button>
@@ -220,7 +221,7 @@ export function AMSPanel() {
           onClose={() => setEditFor(null)}
           onCalibrate={() => {
             setEditFor(null);
-            setCalibrating(true);
+            onCalibrate();
           }}
         />
       )}
@@ -238,12 +239,6 @@ export function AMSPanel() {
                   }
             }
           />
-        </Suspense>
-      )}
-
-      {calibrating && (
-        <Suspense fallback={null}>
-          <CalibrationDialog onClose={() => setCalibrating(false)} />
         </Suspense>
       )}
     </div>
