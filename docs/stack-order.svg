@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="914" height="390" viewBox="0 0 914 390" role="img" aria-labelledby="title desc">
+  <title id="title">Predicting the color of a six-layer print</title>
+  <desc id="desc">A spool profile drives the optical model and recipe search. Reversing magenta, cyan and yellow pairs changes the predicted face from green to mauve, using the same amount of each filament.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="#45647b" d="M0 0l6 3-6 3z"/></marker>
+    <style>
+      text {font-family:Arial,Helvetica,sans-serif}
+      .line {fill:none;stroke:#45647b;stroke-width:1.7;marker-end:url(#arrow)}
+      .heading {font-size:20px;font-weight:bold}
+      .label {font-size:17px;font-weight:bold}
+      .caption {font-size:15px;fill:#40576a}
+      .letter {font-size:18px;font-weight:bold;text-anchor:middle}
+      .hex {font-family:Consolas,monospace;font-size:18px}
+    </style>
+  </defs>
+  <rect width="914" height="390" fill="#fff"/>
+  <g fill="#183449">
+    <text x="35" y="39" class="heading">A   /   From spool to slicer</text>
+    <g text-anchor="middle">
+    <g transform="translate(35 62)">
+      <rect width="180" height="68" rx="5" fill="#eff5fa" stroke="#6287a4" stroke-width="1.4"/>
+      <text x="90" y="27" class="label">Spool profiles</text><text x="90" y="50" class="caption">Stock or calibrated</text>
+      <path class="line" d="M181 34h32"/>
+    </g>
+    <g transform="translate(256 62)">
+      <rect width="180" height="68" rx="5" fill="#eff5fa" stroke="#6287a4" stroke-width="1.4"/>
+      <text x="90" y="27" class="label">Optical model</text><text x="90" y="50" class="caption">Kubelka-Munk</text>
+      <path class="line" d="M181 34h32"/>
+    </g>
+    <g transform="translate(477 62)">
+      <rect width="180" height="68" rx="5" fill="#eff5fa" stroke="#6287a4" stroke-width="1.4"/>
+      <text x="90" y="27" class="label">Recipe search</text><text x="90" y="50" class="caption">Color + layer cost</text>
+      <path class="line" d="M181 34h32"/>
+    </g>
+    <g transform="translate(698 62)">
+      <rect width="180" height="68" rx="5" fill="#e4f5ef" stroke="#17816a" stroke-width="1.4"/>
+      <text x="90" y="27" class="label">Bambu Studio</text><text x="90" y="50" class="caption">Slice the 3MF</text>
+    </g>
+    </g>
+    <path d="M35 155H878" stroke="#cedae2"/>
+    <text x="35" y="188" class="heading">B   /   Same material, different layer order</text>
+    <g class="caption">
+      <text x="146" y="217">First layer</text><path class="line" d="M233 212h211"/>
+      <text x="458" y="217">Top layer</text><text x="621" y="217">Predicted face color</text>
+    </g>
+    <g transform="translate(0 230)">
+      <text x="36" y="26" class="label">Original</text>
+      <rect x="146" width="62" height="40" fill="#ec008c"/><text x="177" y="26" fill="#fff" class="letter">M</text>
+      <rect x="211" width="62" height="40" fill="#ec008c"/><text x="242" y="26" fill="#fff" class="letter">M</text>
+      <rect x="276" width="62" height="40" fill="#0086d6"/><text x="307" y="26" fill="#fff" class="letter">C</text>
+      <rect x="341" width="62" height="40" fill="#0086d6"/><text x="372" y="26" fill="#fff" class="letter">C</text>
+      <rect x="406" width="62" height="40" fill="#f4ee2a"/><text x="437" y="26" fill="#242d36" class="letter">Y</text>
+      <rect x="471" width="62" height="40" fill="#f4ee2a"/><text x="502" y="26" fill="#242d36" class="letter">Y</text>
+      <path class="line" d="M546 20h56"/>
+      <rect x="620" width="104" height="40" rx="3" fill="#829c3d"/><text x="741" y="26" class="hex">#829C3D</text>
+    </g>
+    <g transform="translate(0 292)">
+      <text x="36" y="26" class="label">Reversed</text>
+      <rect x="146" width="62" height="40" fill="#f4ee2a"/><text x="177" y="26" fill="#242d36" class="letter">Y</text>
+      <rect x="211" width="62" height="40" fill="#f4ee2a"/><text x="242" y="26" fill="#242d36" class="letter">Y</text>
+      <rect x="276" width="62" height="40" fill="#0086d6"/><text x="307" y="26" fill="#fff" class="letter">C</text>
+      <rect x="341" width="62" height="40" fill="#0086d6"/><text x="372" y="26" fill="#fff" class="letter">C</text>
+      <rect x="406" width="62" height="40" fill="#ec008c"/><text x="437" y="26" fill="#fff" class="letter">M</text>
+      <rect x="471" width="62" height="40" fill="#ec008c"/><text x="502" y="26" fill="#fff" class="letter">M</text>
+      <path class="line" d="M546 20h56"/>
+      <rect x="620" width="104" height="40" rx="3" fill="#9b5580"/><text x="741" y="26" class="hex">#9B5580</text>
+    </g>
+    <text x="36" y="367" class="caption">PLA Basic on 0.84 mm white   ·   6 × 0.08 mm   ·   M  magenta     C  cyan     Y  yellow   ·   Simulated in front light</text>
+  </g>
+</svg>

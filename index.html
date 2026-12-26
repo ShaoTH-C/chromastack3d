@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0b10" />
+    <title>Chromastack · 3D 打印叠色</title>
+    <link rel="canonical" href="https://chromastack3d.com/" />
+    <meta
+      name="description"
+      content="用 AMS 里的 4 卷耗材叠出目标颜色：色卡、图片和 3D 模型，算好每一层，导出 Bambu Studio 能直接打印的 3MF。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Chromastack · 3D 打印叠色" />
+    <meta property="og:description" content="用 AMS 里的 4 卷耗材叠出目标颜色，导出 Bambu Studio 能直接打印的 3MF。" />
+    <meta property="og:url" content="https://chromastack3d.com/" />
+    <meta property="og:image" content="https://chromastack3d.com/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      if (location.hostname === 'www.chromastack3d.com') {
+        const canonical = new URL(location.href);
+        canonical.hostname = 'chromastack3d.com';
+        location.replace(canonical.href);
+      }
+      // the saved theme, before the first paint
+      try {
+        var light = JSON.parse(localStorage.getItem('chromastack/v1')).state.theme === 'light';
+        document.documentElement.dataset.theme = light ? 'light' : 'dark';
+        document.documentElement.classList.toggle('dark', !light);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

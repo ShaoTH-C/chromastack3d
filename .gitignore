@@ -1,0 +1,16 @@
+node_modules
+dist
+*.tsbuildinfo
+.vite
+.cache
+coverage
+.DS_Store
+Thumbs.db
+.idea
+*.swp
+*.local
+*.log
+
+*.3mf
+*.stl
+*.pdf
