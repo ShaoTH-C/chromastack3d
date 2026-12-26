@@ -3,8 +3,6 @@ import type { Strings } from './index';
 export const app: Strings = {
   zh: {
     'shell.title': '耗材实拍校准与 3D 打印配色 | 平面叠色、背光透色、侧壁混色',
-    'shell.tagline': '耗材实拍校准 · 平面叠色、背光透色与 3D 侧壁混色',
-    'shell.tagline.short': '耗材实拍校准',
     'shell.github': 'GitHub 仓库',
     'shell.licenses': '关于与开源许可',
     'about.title': '关于 ChromaStack3D',
@@ -90,8 +88,6 @@ export const app: Strings = {
   },
   en: {
     'shell.title': 'Photo-based filament calibration for flat prints, backlit panels and 3D surfaces',
-    'shell.tagline': 'Photo calibration · Flat prints, backlit panels and 3D walls',
-    'shell.tagline.short': 'Photo calibration',
     'shell.github': 'GitHub repository',
     'shell.licenses': 'About & licenses',
     'about.title': 'About ChromaStack3D',

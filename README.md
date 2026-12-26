@@ -2,7 +2,9 @@
 
 <img src="public/icon-192.png" width="72" alt="">
 
-# ChromaStack3D · Photo-based filament calibration
+# ChromaStack3D
+
+**A unified, photo-calibrated optical color engine for multi-material FDM printing.**
 
 Calibrate four spools from a photograph, preview color on flat prints, backlit panels and 3D sidewalls, then export a Bambu Studio 3MF project from your browser.
 

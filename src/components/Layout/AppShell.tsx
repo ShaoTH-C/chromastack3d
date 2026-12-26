@@ -173,12 +173,7 @@ function TopBar({ desktop, onCalibrate }: { desktop: boolean; onCalibrate: () =>
           </div>
           <div className="flex flex-col leading-tight min-w-0">
             <h1 className="text-xs min-[400px]:text-sm font-semibold text-white truncate">ChromaStack3D</h1>
-            {desktop ? (
-              <>
-                <span className="hidden xl:block text-[11px] text-ink-300 whitespace-nowrap">{t('shell.tagline')}</span>
-                <span className="xl:hidden text-[11px] text-ink-300">{t('shell.tagline.short')}</span>
-              </>
-            ) : (
+            {!desktop && (
               <button
                 type="button"
                 aria-haspopup="dialog"
