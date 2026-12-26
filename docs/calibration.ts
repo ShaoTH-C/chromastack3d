@@ -105,15 +105,23 @@ const series = cards.map(card => {
   const other = board.stacks.filter(([digits]) => !used.has(digits));
   assert.equal(used.size, 45);
   assert.equal(other.length, 56);
-  const errors = (library: Map<string, Filament>) => {
+  const predictions = (library: Map<string, Filament>) => {
     const [r, g, b] = board.backing;
     const plate = compositeStackKM([{ filamentId: card.base, thickness: board.baseMm }], library, linearToRgb({ r, g, b }));
     return other.map(([digits, hex]) => {
       const layers = [...digits].map(d => ({ filamentId: board.filaments[Number(d)], thickness: board.layerMm }));
-      return deltaE2000(rgbToLab(compositeStackKM(layers, library, plate)), rgbToLab(hexToRgb(hex)));
+      const rgb = compositeStackKM(layers, library, plate);
+      return { color: rgbToHex(rgb), error: deltaE2000(rgbToLab(rgb), rgbToLab(hexToRgb(hex))) };
     });
   };
-  return { name: card.name, x: errors(before), y: errors(after) };
+  const initial = predictions(before);
+  const fitted = predictions(after);
+  const samples = other.map(([digits, photo], i) => {
+    const { a, b } = rgbToLab(hexToRgb(photo));
+    const hue = (Math.atan2(b, a) + 2 * Math.PI) % (2 * Math.PI);
+    return { digits, photo, hue, initial: initial[i], fitted: fitted[i] };
+  });
+  return { name: card.name, x: initial.map(p => p.error), y: fitted.map(p => p.error), samples };
 });
 
 const mean = (a: number[]) => (a.reduce((s, e) => s + e, 0) / a.length).toFixed(2);
@@ -145,3 +153,46 @@ write('calibration-errors', 460, 'Color error before and after fitting the calib
   panels.join('\n') + `
 <path d="M32 415H888" stroke="#c4d3dd"/>
 <text x="460" y="443" text-anchor="middle">Below the dashed line, calibration reduced error. Both sets use ChromaPrint3D PLA Basic photographs.</text>`);
+
+const chart = series.map(({ name, x, y, samples }, i) => {
+  const ordered = [...samples].sort((a, b) => a.hue - b.hue);
+  const improved = samples.filter(p => p.fitted.error < p.initial.error).length;
+  const height = (error: number) => +(155 - error * 112 / limit).toFixed(2);
+  const ticks = [];
+  for (let j = 0; j <= limit; j += 10) {
+    ticks.push(`<path d="M108 ${height(j)}h784" stroke="#d3dee6"/>
+<text x="94" y="${height(j) + 5}" text-anchor="end">${j}</text>`);
+  }
+  const columns = ordered.map(({ digits, initial, fitted, photo }, j) => {
+    const y0 = height(initial.error);
+    const y1 = height(fitted.error);
+    return `<g transform="translate(${115 + 14 * j} 0)">
+<title>${name} ${digits} · ΔE₀₀ ${initial.error.toFixed(2)} → ${fitted.error.toFixed(2)}</title>
+<path d="M0 ${y0}V${y1}" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="${y0}" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="${y1}" r="3" fill="#00689b"/>
+<path fill="${initial.color}" d="M-7 168h14v22h-14z"/>
+<path fill="${photo}" d="M-7 190h14v22h-14z"/>
+<path fill="${fitted.color}" d="M-7 212h14v22h-14z"/>
+</g>`;
+  });
+  return `<g transform="translate(0 ${52 + i * 260})">
+<text x="28" y="21" font-size="20" font-weight="bold">${name}</text>
+<text x="108" y="21" font-size="19">Mean ΔE₀₀   ${mean(x)} → ${mean(y)}</text>
+<text x="892" y="21" text-anchor="end" font-weight="bold">${improved} of ${samples.length} closer to the photo</text>
+${ticks.join('\n')}
+<path d="M108 43V155H892" fill="none" stroke="#183449"/>
+<g text-anchor="end"><text x="94" y="185">Before</text><text x="94" y="207" font-weight="bold">Photo</text><text x="94" y="229">After</text></g>
+${columns.join('\n')}
+</g>`;
+});
+write('calibration-swatches', 575, 'Predicted and photographed colors for 112 filament stacks',
+  'Each column shows one stack. The marks plot error before and after fitting. The middle strip is the photographed color, with predictions above and below it.', `
+<text x="28" y="29" font-weight="bold">Color error (ΔE₀₀)</text>
+<circle cx="229" cy="23" r="4.5" fill="white" stroke="#b04d14" stroke-width="2"/>
+<text x="241" y="29">Before</text>
+<circle cx="321" cy="23" r="4" fill="#00689b"/>
+<text x="333" y="29">After</text>
+<text x="892" y="29" text-anchor="end">One stack per column, ordered by photo hue</text>
+<path d="M28 45H892M28 306H892" stroke="#acbfce"/>
+${chart.join('\n')}`);

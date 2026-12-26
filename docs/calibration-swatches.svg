@@ -1,0 +1,1052 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="575" viewBox="0 0 920 575" role="img" aria-labelledby="title desc">
+<title id="title">Predicted and photographed colors for 112 filament stacks</title>
+<desc id="desc">Each column shows one stack. The marks plot error before and after fitting. The middle strip is the photographed color, with predictions above and below it.</desc>
+<rect width="920" height="575" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#183449">
+<text x="28" y="29" font-weight="bold">Color error (ΔE₀₀)</text>
+<circle cx="229" cy="23" r="4.5" fill="white" stroke="#b04d14" stroke-width="2"/>
+<text x="241" y="29">Before</text>
+<circle cx="321" cy="23" r="4" fill="#00689b"/>
+<text x="333" y="29">After</text>
+<text x="892" y="29" text-anchor="end">One stack per column, ordered by photo hue</text>
+<path d="M28 45H892M28 306H892" stroke="#acbfce"/>
+<g transform="translate(0 52)">
+<text x="28" y="21" font-size="20" font-weight="bold">CMYW</text>
+<text x="108" y="21" font-size="19">Mean ΔE₀₀   9.83 → 2.81</text>
+<text x="892" y="21" text-anchor="end" font-weight="bold">56 of 56 closer to the photo</text>
+<path d="M108 155h784" stroke="#d3dee6"/>
+<text x="94" y="160" text-anchor="end">0</text>
+<path d="M108 117.67h784" stroke="#d3dee6"/>
+<text x="94" y="122.67" text-anchor="end">10</text>
+<path d="M108 80.33h784" stroke="#d3dee6"/>
+<text x="94" y="85.33" text-anchor="end">20</text>
+<path d="M108 43h784" stroke="#d3dee6"/>
+<text x="94" y="48" text-anchor="end">30</text>
+<path d="M108 43V155H892" fill="none" stroke="#183449"/>
+<g text-anchor="end"><text x="94" y="185">Before</text><text x="94" y="207" font-weight="bold">Photo</text><text x="94" y="229">After</text></g>
+<g transform="translate(115 0)">
+<title>CMYW 02122 · ΔE₀₀ 3.50 → 1.72</title>
+<path d="M0 141.94V148.59" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="141.94" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="148.59" r="3" fill="#00689b"/>
+<path fill="#e43f81" d="M-7 168h14v22h-14z"/>
+<path fill="#d64d77" d="M-7 190h14v22h-14z"/>
+<path fill="#ce4f72" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(129 0)">
+<title>CMYW 02120 · ΔE₀₀ 3.85 → 2.71</title>
+<path d="M0 140.61V144.9" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="140.61" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.9" r="3" fill="#00689b"/>
+<path fill="#e47793" d="M-7 168h14v22h-14z"/>
+<path fill="#d47787" d="M-7 190h14v22h-14z"/>
+<path fill="#d4818c" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(143 0)">
+<title>CMYW 02102 · ΔE₀₀ 8.20 → 2.69</title>
+<path d="M0 124.4V144.97" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="124.4" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.97" r="3" fill="#00689b"/>
+<path fill="#e44287" d="M-7 168h14v22h-14z"/>
+<path fill="#dd637c" d="M-7 190h14v22h-14z"/>
+<path fill="#d3607d" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(157 0)">
+<title>CMYW 02212 · ΔE₀₀ 6.76 → 1.62</title>
+<path d="M0 129.78V148.96" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="129.78" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="148.96" r="3" fill="#00689b"/>
+<path fill="#e44172" d="M-7 168h14v22h-14z"/>
+<path fill="#d15c69" d="M-7 190h14v22h-14z"/>
+<path fill="#ce5666" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(171 0)">
+<title>CMYW 02312 · ΔE₀₀ 14.79 → 3.37</title>
+<path d="M0 99.79V142.41" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="99.79" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.41" r="3" fill="#00689b"/>
+<path fill="#954173" d="M-7 168h14v22h-14z"/>
+<path fill="#9f5b5f" d="M-7 190h14v22h-14z"/>
+<path fill="#9d5b67" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(185 0)">
+<title>CMYW 02012 · ΔE₀₀ 10.09 → 2.84</title>
+<path d="M0 117.35V144.38" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="117.35" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.38" r="3" fill="#00689b"/>
+<path fill="#e44274" d="M-7 168h14v22h-14z"/>
+<path fill="#d9696c" d="M-7 190h14v22h-14z"/>
+<path fill="#d35f67" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(199 0)">
+<title>CMYW 02112 · ΔE₀₀ 10.04 → 3.12</title>
+<path d="M0 117.5V143.34" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="117.5" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.34" r="3" fill="#00689b"/>
+<path fill="#e44270" d="M-7 168h14v22h-14z"/>
+<path fill="#dc6262" d="M-7 190h14v22h-14z"/>
+<path fill="#d05f64" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(213 0)">
+<title>CMYW 02221 · ΔE₀₀ 5.43 → 4.02</title>
+<path d="M0 134.73V140.01" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="134.73" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="140.01" r="3" fill="#00689b"/>
+<path fill="#e47347" d="M-7 168h14v22h-14z"/>
+<path fill="#cc7c52" d="M-7 190h14v22h-14z"/>
+<path fill="#ce7a40" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(227 0)">
+<title>CMYW 02210 · ΔE₀₀ 8.49 → 3.18</title>
+<path d="M0 123.29V143.12" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="123.29" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.12" r="3" fill="#00689b"/>
+<path fill="#e48f81" d="M-7 168h14v22h-14z"/>
+<path fill="#d29777" d="M-7 190h14v22h-14z"/>
+<path fill="#d4947d" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(241 0)">
+<title>CMYW 02021 · ΔE₀₀ 7.41 → 3.24</title>
+<path d="M0 127.34V142.91" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="127.34" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.91" r="3" fill="#00689b"/>
+<path fill="#e47449" d="M-7 168h14v22h-14z"/>
+<path fill="#d58856" d="M-7 190h14v22h-14z"/>
+<path fill="#d38042" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(255 0)">
+<title>CMYW 02121 · ΔE₀₀ 6.49 → 2.70</title>
+<path d="M0 130.76V144.92" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="130.76" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.92" r="3" fill="#00689b"/>
+<path fill="#e47443" d="M-7 168h14v22h-14z"/>
+<path fill="#d38249" d="M-7 190h14v22h-14z"/>
+<path fill="#d0803c" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(269 0)">
+<title>CMYW 02100 · ΔE₀₀ 11.50 → 4.13</title>
+<path d="M0 112.07V139.57" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="112.07" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="139.57" r="3" fill="#00689b"/>
+<path fill="#e4a29c" d="M-7 168h14v22h-14z"/>
+<path fill="#dcb69c" d="M-7 190h14v22h-14z"/>
+<path fill="#daac98" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(283 0)">
+<title>CMYW 02211 · ΔE₀₀ 6.83 → 3.33</title>
+<path d="M0 129.5V142.57" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="129.5" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.57" r="3" fill="#00689b"/>
+<path fill="#e48d40" d="M-7 168h14v22h-14z"/>
+<path fill="#d59b51" d="M-7 190h14v22h-14z"/>
+<path fill="#d09339" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(297 0)">
+<title>CMYW 02201 · ΔE₀₀ 7.47 → 3.39</title>
+<path d="M0 127.12V142.35" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="127.12" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.35" r="3" fill="#00689b"/>
+<path fill="#e48f4a" d="M-7 168h14v22h-14z"/>
+<path fill="#d59e58" d="M-7 190h14v22h-14z"/>
+<path fill="#d49344" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(311 0)">
+<title>CMYW 02110 · ΔE₀₀ 12.20 → 3.94</title>
+<path d="M0 109.44V140.28" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="109.44" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="140.28" r="3" fill="#00689b"/>
+<path fill="#e4a07e" d="M-7 168h14v22h-14z"/>
+<path fill="#dab172" d="M-7 190h14v22h-14z"/>
+<path fill="#d6ab7a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(325 0)">
+<title>CMYW 02010 · ΔE₀₀ 12.64 → 5.29</title>
+<path d="M0 107.83V135.26" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="107.83" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="135.26" r="3" fill="#00689b"/>
+<path fill="#e4a282" d="M-7 168h14v22h-14z"/>
+<path fill="#ddb982" d="M-7 190h14v22h-14z"/>
+<path fill="#daac7e" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(339 0)">
+<title>CMYW 02321 · ΔE₀₀ 4.76 → 0.83</title>
+<path d="M0 137.24V151.89" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="137.24" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="151.89" r="3" fill="#00689b"/>
+<path fill="#957349" d="M-7 168h14v22h-14z"/>
+<path fill="#9b7b41" d="M-7 190h14v22h-14z"/>
+<path fill="#9d7d42" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(353 0)">
+<title>CMYW 02111 · ΔE₀₀ 8.63 → 3.01</title>
+<path d="M0 122.79V143.75" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="122.79" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.75" r="3" fill="#00689b"/>
+<path fill="#e49f3f" d="M-7 168h14v22h-14z"/>
+<path fill="#deb348" d="M-7 190h14v22h-14z"/>
+<path fill="#d2a839" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(367 0)">
+<title>CMYW 02011 · ΔE₀₀ 9.91 → 4.35</title>
+<path d="M0 117.99V138.75" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="117.99" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="138.75" r="3" fill="#00689b"/>
+<path fill="#e4a040" d="M-7 168h14v22h-14z"/>
+<path fill="#deb951" d="M-7 190h14v22h-14z"/>
+<path fill="#d6a939" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(381 0)">
+<title>CMYW 02101 · ΔE₀₀ 10.22 → 3.77</title>
+<path d="M0 116.85V140.92" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="116.85" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="140.92" r="3" fill="#00689b"/>
+<path fill="#e4a044" d="M-7 168h14v22h-14z"/>
+<path fill="#dbb74e" d="M-7 190h14v22h-14z"/>
+<path fill="#d6aa3e" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(395 0)">
+<title>CMYW 02001 · ΔE₀₀ 10.99 → 5.19</title>
+<path d="M0 113.95V135.61" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="113.95" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="135.61" r="3" fill="#00689b"/>
+<path fill="#e4a24e" d="M-7 168h14v22h-14z"/>
+<path fill="#dcbb5a" d="M-7 190h14v22h-14z"/>
+<path fill="#d9ab48" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(409 0)">
+<title>CMYW 02301 · ΔE₀₀ 4.15 → 2.44</title>
+<path d="M0 139.52V145.89" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="139.52" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="145.89" r="3" fill="#00689b"/>
+<path fill="#8b9d4e" d="M-7 168h14v22h-14z"/>
+<path fill="#98a344" d="M-7 190h14v22h-14z"/>
+<path fill="#9c9f47" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(423 0)">
+<title>CMYW 02131 · ΔE₀₀ 5.30 → 1.98</title>
+<path d="M0 135.21V147.62" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="135.21" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="147.62" r="3" fill="#00689b"/>
+<path fill="#779444" d="M-7 168h14v22h-14z"/>
+<path fill="#89993a" d="M-7 190h14v22h-14z"/>
+<path fill="#8f983c" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(437 0)">
+<title>CMYW 02310 · ΔE₀₀ 8.14 → 4.85</title>
+<path d="M0 124.61V136.91" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="124.61" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="136.91" r="3" fill="#00689b"/>
+<path fill="#8b9d82" d="M-7 168h14v22h-14z"/>
+<path fill="#969e6b" d="M-7 190h14v22h-14z"/>
+<path fill="#9da07e" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(451 0)">
+<title>CMYW 02031 · ΔE₀₀ 6.04 → 3.01</title>
+<path d="M0 132.46V143.76" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="132.46" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.76" r="3" fill="#00689b"/>
+<path fill="#77954d" d="M-7 168h14v22h-14z"/>
+<path fill="#8e9f4c" d="M-7 190h14v22h-14z"/>
+<path fill="#919847" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(465 0)">
+<title>CMYW 02013 · ΔE₀₀ 17.31 → 2.56</title>
+<path d="M0 90.39V145.45" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="90.39" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="145.45" r="3" fill="#00689b"/>
+<path fill="#498b7e" d="M-7 168h14v22h-14z"/>
+<path fill="#849569" d="M-7 190h14v22h-14z"/>
+<path fill="#84906b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(479 0)">
+<title>CMYW 02130 · ΔE₀₀ 10.69 → 3.46</title>
+<path d="M0 115.09V142.08" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="115.09" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.08" r="3" fill="#00689b"/>
+<path fill="#709699" d="M-7 168h14v22h-14z"/>
+<path fill="#899689" d="M-7 190h14v22h-14z"/>
+<path fill="#939a8e" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(493 0)">
+<title>CMYW 02313 · ΔE₀₀ 12.56 → 4.41</title>
+<path d="M0 108.12V138.53" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="108.12" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="138.53" r="3" fill="#00689b"/>
+<path fill="#41887e" d="M-7 168h14v22h-14z"/>
+<path fill="#5b875e" d="M-7 190h14v22h-14z"/>
+<path fill="#60856a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(507 0)">
+<title>CMYW 02103 · ΔE₀₀ 15.50 → 3.04</title>
+<path d="M0 97.13V143.67" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="97.13" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.67" r="3" fill="#00689b"/>
+<path fill="#498b98" d="M-7 168h14v22h-14z"/>
+<path fill="#85968c" d="M-7 190h14v22h-14z"/>
+<path fill="#84918b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(521 0)">
+<title>CMYW 02303 · ΔE₀₀ 6.22 → 2.53</title>
+<path d="M0 131.79V145.56" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="131.79" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="145.56" r="3" fill="#00689b"/>
+<path fill="#4189cc" d="M-7 168h14v22h-14z"/>
+<path fill="#688dc6" d="M-7 190h14v22h-14z"/>
+<path fill="#6286bf" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(535 0)">
+<title>CMYW 02333 · ΔE₀₀ 3.72 → 2.33</title>
+<path d="M0 141.12V146.31" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="141.12" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="146.31" r="3" fill="#00689b"/>
+<path fill="#3f81ca" d="M-7 168h14v22h-14z"/>
+<path fill="#4e7bbc" d="M-7 190h14v22h-14z"/>
+<path fill="#4b75b8" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(549 0)">
+<title>CMYW 02330 · ΔE₀₀ 3.80 → 0.93</title>
+<path d="M0 140.82V151.52" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="140.82" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="151.52" r="3" fill="#00689b"/>
+<path fill="#6c94cd" d="M-7 168h14v22h-14z"/>
+<path fill="#7690c0" d="M-7 190h14v22h-14z"/>
+<path fill="#7990c0" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(563 0)">
+<title>CMYW 02033 · ΔE₀₀ 6.43 → 3.01</title>
+<path d="M0 130.98V143.75" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="130.98" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.75" r="3" fill="#00689b"/>
+<path fill="#3f83cc" d="M-7 168h14v22h-14z"/>
+<path fill="#6687c5" d="M-7 190h14v22h-14z"/>
+<path fill="#5b7fbe" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(577 0)">
+<title>CMYW 02030 · ΔE₀₀ 10.19 → 1.84</title>
+<path d="M0 116.97V148.14" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="116.97" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="148.14" r="3" fill="#00689b"/>
+<path fill="#7097cf" d="M-7 168h14v22h-14z"/>
+<path fill="#969fc7" d="M-7 190h14v22h-14z"/>
+<path fill="#959ac6" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(591 0)">
+<title>CMYW 02003 · ΔE₀₀ 15.13 → 3.12</title>
+<path d="M0 98.52V143.35" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="98.52" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.35" r="3" fill="#00689b"/>
+<path fill="#498cce" d="M-7 168h14v22h-14z"/>
+<path fill="#919bcc" d="M-7 190h14v22h-14z"/>
+<path fill="#8692c5" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(605 0)">
+<title>CMYW 02300 · ΔE₀₀ 9.33 → 1.45</title>
+<path d="M0 120.18V149.58" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="120.18" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="149.58" r="3" fill="#00689b"/>
+<path fill="#879fcf" d="M-7 168h14v22h-14z"/>
+<path fill="#a2a4c6" d="M-7 190h14v22h-14z"/>
+<path fill="#a0a1c7" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(619 0)">
+<title>CMYW 02233 · ΔE₀₀ 12.30 → 3.35</title>
+<path d="M0 109.09V142.51" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="109.09" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.51" r="3" fill="#00689b"/>
+<path fill="#3f7bb9" d="M-7 168h14v22h-14z"/>
+<path fill="#676eab" d="M-7 190h14v22h-14z"/>
+<path fill="#5a6aa6" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(633 0)">
+<title>CMYW 02323 · ΔE₀₀ 14.57 → 3.51</title>
+<path d="M0 100.62V141.88" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="100.62" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="141.88" r="3" fill="#00689b"/>
+<path fill="#426db4" d="M-7 168h14v22h-14z"/>
+<path fill="#6e63a2" d="M-7 190h14v22h-14z"/>
+<path fill="#6363a2" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(647 0)">
+<title>CMYW 02203 · ΔE₀₀ 19.76 → 2.73</title>
+<path d="M0 81.21V144.8" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="81.21" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.8" r="3" fill="#00689b"/>
+<path fill="#497fbc" d="M-7 168h14v22h-14z"/>
+<path fill="#8d7fb4" d="M-7 190h14v22h-14z"/>
+<path fill="#837aae" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(661 0)">
+<title>CMYW 02230 · ΔE₀₀ 14.87 → 0.51</title>
+<path d="M0 99.5V153.11" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="99.5" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="153.11" r="3" fill="#00689b"/>
+<path fill="#708bbc" d="M-7 168h14v22h-14z"/>
+<path fill="#9385af" d="M-7 190h14v22h-14z"/>
+<path fill="#9285b0" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(675 0)">
+<title>CMYW 02023 · ΔE₀₀ 20.86 → 3.03</title>
+<path d="M0 77.13V143.67" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="77.13" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.67" r="3" fill="#00689b"/>
+<path fill="#496db6" d="M-7 168h14v22h-14z"/>
+<path fill="#8d6ba9" d="M-7 190h14v22h-14z"/>
+<path fill="#8366a6" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(689 0)">
+<title>CMYW 02332 · ΔE₀₀ 8.26 → 1.99</title>
+<path d="M0 124.16V147.57" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="124.16" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="147.57" r="3" fill="#00689b"/>
+<path fill="#7c41ae" d="M-7 168h14v22h-14z"/>
+<path fill="#845aa1" d="M-7 190h14v22h-14z"/>
+<path fill="#7f549d" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(703 0)">
+<title>CMYW 02223 · ΔE₀₀ 22.28 → 2.42</title>
+<path d="M0 71.8V145.98" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="71.8" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="145.98" r="3" fill="#00689b"/>
+<path fill="#496da9" d="M-7 168h14v22h-14z"/>
+<path fill="#89619c" d="M-7 190h14v22h-14z"/>
+<path fill="#806096" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(717 0)">
+<title>CMYW 02032 · ΔE₀₀ 12.57 → 2.92</title>
+<path d="M0 108.06V144.09" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="108.06" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.09" r="3" fill="#00689b"/>
+<path fill="#8041af" d="M-7 168h14v22h-14z"/>
+<path fill="#9862a3" d="M-7 190h14v22h-14z"/>
+<path fill="#9659a1" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(731 0)">
+<title>CMYW 02320 · ΔE₀₀ 8.59 → 3.32</title>
+<path d="M0 122.93V142.61" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="122.93" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.61" r="3" fill="#00689b"/>
+<path fill="#9177b7" d="M-7 168h14v22h-14z"/>
+<path fill="#a476a6" d="M-7 190h14v22h-14z"/>
+<path fill="#a17eac" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(745 0)">
+<title>CMYW 02232 · ΔE₀₀ 10.35 → 1.96</title>
+<path d="M0 116.34V147.67" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="116.34" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="147.67" r="3" fill="#00689b"/>
+<path fill="#8040a1" d="M-7 168h14v22h-14z"/>
+<path fill="#965795" d="M-7 190h14v22h-14z"/>
+<path fill="#945190" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(759 0)">
+<title>CMYW 02302 · ΔE₀₀ 11.34 → 2.38</title>
+<path d="M0 112.65V146.13" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="112.65" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="146.13" r="3" fill="#00689b"/>
+<path fill="#9142af" d="M-7 168h14v22h-14z"/>
+<path fill="#a85ea3" d="M-7 190h14v22h-14z"/>
+<path fill="#9f5ba2" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(773 0)">
+<title>CMYW 02322 · ΔE₀₀ 6.92 → 1.45</title>
+<path d="M0 129.17V149.59" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="129.17" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="149.59" r="3" fill="#00689b"/>
+<path fill="#9a3f9d" d="M-7 168h14v22h-14z"/>
+<path fill="#a64f92" d="M-7 190h14v22h-14z"/>
+<path fill="#a04e8d" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(787 0)">
+<title>CMYW 02123 · ΔE₀₀ 28.97 → 2.54</title>
+<path d="M0 46.83V145.52" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="46.83" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="145.52" r="3" fill="#00689b"/>
+<path fill="#496d90" d="M-7 168h14v22h-14z"/>
+<path fill="#87657a" d="M-7 190h14v22h-14z"/>
+<path fill="#81667c" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(801 0)">
+<title>CMYW 02000 · ΔE₀₀ 6.02 → 2.14</title>
+<path d="M0 132.54V147.01" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="132.54" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="147.01" r="3" fill="#00689b"/>
+<path fill="#e4a3d1" d="M-7 168h14v22h-14z"/>
+<path fill="#e3b5d0" d="M-7 190h14v22h-14z"/>
+<path fill="#ddadcc" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(815 0)">
+<title>CMYW 02020 · ΔE₀₀ 3.15 → 0.83</title>
+<path d="M0 143.26V151.9" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="143.26" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="151.9" r="3" fill="#00689b"/>
+<path fill="#e477b9" d="M-7 168h14v22h-14z"/>
+<path fill="#da7fb0" d="M-7 190h14v22h-14z"/>
+<path fill="#d781b0" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(829 0)">
+<title>CMYW 02002 · ΔE₀₀ 7.88 → 3.63</title>
+<path d="M0 125.59V141.46" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="125.59" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="141.46" r="3" fill="#00689b"/>
+<path fill="#e442b1" d="M-7 168h14v22h-14z"/>
+<path fill="#e16cac" d="M-7 190h14v22h-14z"/>
+<path fill="#d660a6" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(843 0)">
+<title>CMYW 02220 · ΔE₀₀ 4.02 → 2.77</title>
+<path d="M0 139.98V144.66" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="139.98" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.66" r="3" fill="#00689b"/>
+<path fill="#e477ac" d="M-7 168h14v22h-14z"/>
+<path fill="#cf72a1" d="M-7 190h14v22h-14z"/>
+<path fill="#d27ba2" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(857 0)">
+<title>CMYW 02202 · ΔE₀₀ 4.76 → 2.45</title>
+<path d="M0 137.24V145.86" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="137.24" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="145.86" r="3" fill="#00689b"/>
+<path fill="#e441a3" d="M-7 168h14v22h-14z"/>
+<path fill="#d85e9e" d="M-7 190h14v22h-14z"/>
+<path fill="#d15796" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(871 0)">
+<title>CMYW 02022 · ΔE₀₀ 3.44 → 2.34</title>
+<path d="M0 142.15V146.28" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="142.15" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="146.28" r="3" fill="#00689b"/>
+<path fill="#e43f9e" d="M-7 168h14v22h-14z"/>
+<path fill="#d85598" d="M-7 190h14v22h-14z"/>
+<path fill="#d04f90" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(885 0)">
+<title>CMYW 02132 · ΔE₀₀ 14.71 → 1.74</title>
+<path d="M0 100.09V148.52" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="100.09" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="148.52" r="3" fill="#00689b"/>
+<path fill="#804185" d="M-7 168h14v22h-14z"/>
+<path fill="#945a70" d="M-7 190h14v22h-14z"/>
+<path fill="#955874" d="M-7 212h14v22h-14z"/>
+</g>
+</g>
+<g transform="translate(0 312)">
+<text x="28" y="21" font-size="20" font-weight="bold">RYBW</text>
+<text x="108" y="21" font-size="19">Mean ΔE₀₀   6.51 → 3.13</text>
+<text x="892" y="21" text-anchor="end" font-weight="bold">36 of 56 closer to the photo</text>
+<path d="M108 155h784" stroke="#d3dee6"/>
+<text x="94" y="160" text-anchor="end">0</text>
+<path d="M108 117.67h784" stroke="#d3dee6"/>
+<text x="94" y="122.67" text-anchor="end">10</text>
+<path d="M108 80.33h784" stroke="#d3dee6"/>
+<text x="94" y="85.33" text-anchor="end">20</text>
+<path d="M108 43h784" stroke="#d3dee6"/>
+<text x="94" y="48" text-anchor="end">30</text>
+<path d="M108 43V155H892" fill="none" stroke="#183449"/>
+<g text-anchor="end"><text x="94" y="185">Before</text><text x="94" y="207" font-weight="bold">Photo</text><text x="94" y="229">After</text></g>
+<g transform="translate(115 0)">
+<title>RYBW 02320 · ΔE₀₀ 8.52 → 5.91</title>
+<path d="M0 123.18V132.93" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="123.18" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="132.93" r="3" fill="#00689b"/>
+<path fill="#8e777e" d="M-7 168h14v22h-14z"/>
+<path fill="#846167" d="M-7 190h14v22h-14z"/>
+<path fill="#8b6e7b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(129 0)">
+<title>RYBW 02000 · ΔE₀₀ 0.67 → 1.62</title>
+<path d="M0 152.51V148.94" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="152.51" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="148.94" r="3" fill="#00689b"/>
+<path fill="#e0a3ab" d="M-7 168h14v22h-14z"/>
+<path fill="#e1a5ae" d="M-7 190h14v22h-14z"/>
+<path fill="#e1a0ac" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(143 0)">
+<title>RYBW 02220 · ΔE₀₀ 4.53 → 2.40</title>
+<path d="M0 138.07V146.03" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="138.07" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="146.03" r="3" fill="#00689b"/>
+<path fill="#d5777d" d="M-7 168h14v22h-14z"/>
+<path fill="#d16573" d="M-7 190h14v22h-14z"/>
+<path fill="#d66e7a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(157 0)">
+<title>RYBW 02020 · ΔE₀₀ 4.28 → 2.78</title>
+<path d="M0 139.03V144.64" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="139.03" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.64" r="3" fill="#00689b"/>
+<path fill="#da777e" d="M-7 168h14v22h-14z"/>
+<path fill="#db6570" d="M-7 190h14v22h-14z"/>
+<path fill="#db6f7b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(171 0)">
+<title>RYBW 02120 · ΔE₀₀ 4.09 → 2.86</title>
+<path d="M0 139.72V144.3" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="139.72" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.3" r="3" fill="#00689b"/>
+<path fill="#da777d" d="M-7 168h14v22h-14z"/>
+<path fill="#dd666f" d="M-7 190h14v22h-14z"/>
+<path fill="#d96f7a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(185 0)">
+<title>RYBW 02332 · ΔE₀₀ 9.53 → 3.22</title>
+<path d="M0 119.42V142.99" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="119.42" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.99" r="3" fill="#00689b"/>
+<path fill="#7a3f41" d="M-7 168h14v22h-14z"/>
+<path fill="#562527" d="M-7 190h14v22h-14z"/>
+<path fill="#642a2e" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(199 0)">
+<title>RYBW 02032 · ΔE₀₀ 4.59 → 1.42</title>
+<path d="M0 137.87V149.7" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="137.87" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="149.7" r="3" fill="#00689b"/>
+<path fill="#7c3f41" d="M-7 168h14v22h-14z"/>
+<path fill="#732f32" d="M-7 190h14v22h-14z"/>
+<path fill="#772b30" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(213 0)">
+<title>RYBW 02232 · ΔE₀₀ 5.40 → 1.23</title>
+<path d="M0 134.83V150.4" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="134.83" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="150.4" r="3" fill="#00689b"/>
+<path fill="#7b3f40" d="M-7 168h14v22h-14z"/>
+<path fill="#722c2e" d="M-7 190h14v22h-14z"/>
+<path fill="#76292c" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(227 0)">
+<title>RYBW 02322 · ΔE₀₀ 7.46 → 1.56</title>
+<path d="M0 127.15V149.19" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="127.15" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="149.19" r="3" fill="#00689b"/>
+<path fill="#933f3f" d="M-7 168h14v22h-14z"/>
+<path fill="#7e2527" d="M-7 190h14v22h-14z"/>
+<path fill="#85282b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(241 0)">
+<title>RYBW 02022 · ΔE₀₀ 2.14 → 3.91</title>
+<path d="M0 147.03V140.39" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="147.03" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="140.39" r="3" fill="#00689b"/>
+<path fill="#d43f3f" d="M-7 168h14v22h-14z"/>
+<path fill="#dd2e3b" d="M-7 190h14v22h-14z"/>
+<path fill="#d5282b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(255 0)">
+<title>RYBW 02202 · ΔE₀₀ 1.66 → 3.17</title>
+<path d="M0 148.79V143.18" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="148.79" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.18" r="3" fill="#00689b"/>
+<path fill="#d44141" d="M-7 168h14v22h-14z"/>
+<path fill="#db343d" d="M-7 190h14v22h-14z"/>
+<path fill="#d52d2f" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(269 0)">
+<title>RYBW 02132 · ΔE₀₀ 7.09 → 2.08</title>
+<path d="M0 128.55V147.24" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="128.55" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="147.24" r="3" fill="#00689b"/>
+<path fill="#7c3f40" d="M-7 168h14v22h-14z"/>
+<path fill="#712826" d="M-7 190h14v22h-14z"/>
+<path fill="#772b2d" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(283 0)">
+<title>RYBW 02302 · ΔE₀₀ 5.85 → 1.83</title>
+<path d="M0 133.15V148.18" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="133.15" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="148.18" r="3" fill="#00689b"/>
+<path fill="#8c4142" d="M-7 168h14v22h-14z"/>
+<path fill="#872d2b" d="M-7 190h14v22h-14z"/>
+<path fill="#8a2e31" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(297 0)">
+<title>RYBW 02002 · ΔE₀₀ 2.18 → 4.01</title>
+<path d="M0 146.85V140.01" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="146.85" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="140.01" r="3" fill="#00689b"/>
+<path fill="#d94242" d="M-7 168h14v22h-14z"/>
+<path fill="#e53f42" d="M-7 190h14v22h-14z"/>
+<path fill="#db3133" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(311 0)">
+<title>RYBW 02212 · ΔE₀₀ 1.54 → 3.75</title>
+<path d="M0 149.25V140.99" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="149.25" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="140.99" r="3" fill="#00689b"/>
+<path fill="#d4413f" d="M-7 168h14v22h-14z"/>
+<path fill="#db353b" d="M-7 190h14v22h-14z"/>
+<path fill="#d32c2b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(325 0)">
+<title>RYBW 02122 · ΔE₀₀ 2.79 → 3.42</title>
+<path d="M0 144.58V142.21" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="144.58" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.21" r="3" fill="#00689b"/>
+<path fill="#d43f3f" d="M-7 168h14v22h-14z"/>
+<path fill="#e02735" d="M-7 190h14v22h-14z"/>
+<path fill="#d3282a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(339 0)">
+<title>RYBW 02100 · ΔE₀₀ 0.93 → 3.43</title>
+<path d="M0 151.54V142.18" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="151.54" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.18" r="3" fill="#00689b"/>
+<path fill="#e0a299" d="M-7 168h14v22h-14z"/>
+<path fill="#e4a59b" d="M-7 190h14v22h-14z"/>
+<path fill="#df9d9b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(353 0)">
+<title>RYBW 02102 · ΔE₀₀ 2.82 → 3.61</title>
+<path d="M0 144.45V141.51" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="144.45" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="141.51" r="3" fill="#00689b"/>
+<path fill="#d94241" d="M-7 168h14v22h-14z"/>
+<path fill="#e73738" d="M-7 190h14v22h-14z"/>
+<path fill="#d93130" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(367 0)">
+<title>RYBW 02012 · ΔE₀₀ 2.37 → 4.50</title>
+<path d="M0 146.15V138.18" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="146.15" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="138.18" r="3" fill="#00689b"/>
+<path fill="#d9423f" d="M-7 168h14v22h-14z"/>
+<path fill="#e53f3c" d="M-7 190h14v22h-14z"/>
+<path fill="#d8312b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(381 0)">
+<title>RYBW 02112 · ΔE₀₀ 3.02 → 4.68</title>
+<path d="M0 143.74V137.54" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="143.74" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="137.54" r="3" fill="#00689b"/>
+<path fill="#da423f" d="M-7 168h14v22h-14z"/>
+<path fill="#e93737" d="M-7 190h14v22h-14z"/>
+<path fill="#d6302b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(395 0)">
+<title>RYBW 02312 · ΔE₀₀ 6.29 → 2.28</title>
+<path d="M0 131.53V146.47" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="131.53" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="146.47" r="3" fill="#00689b"/>
+<path fill="#90413f" d="M-7 168h14v22h-14z"/>
+<path fill="#872e26" d="M-7 190h14v22h-14z"/>
+<path fill="#842d2b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(409 0)">
+<title>RYBW 02210 · ΔE₀₀ 2.72 → 2.76</title>
+<path d="M0 144.84V144.71" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="144.84" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.71" r="3" fill="#00689b"/>
+<path fill="#db8f7d" d="M-7 168h14v22h-14z"/>
+<path fill="#d88575" d="M-7 190h14v22h-14z"/>
+<path fill="#d9867e" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(423 0)">
+<title>RYBW 02221 · ΔE₀₀ 5.38 → 2.63</title>
+<path d="M0 134.9V145.18" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="134.9" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="145.18" r="3" fill="#00689b"/>
+<path fill="#d5733f" d="M-7 168h14v22h-14z"/>
+<path fill="#d56947" d="M-7 190h14v22h-14z"/>
+<path fill="#d3653a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(437 0)">
+<title>RYBW 02121 · ΔE₀₀ 4.73 → 2.16</title>
+<path d="M0 137.33V146.95" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="137.33" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="146.95" r="3" fill="#00689b"/>
+<path fill="#da743f" d="M-7 168h14v22h-14z"/>
+<path fill="#de6740" d="M-7 190h14v22h-14z"/>
+<path fill="#d7673a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(451 0)">
+<title>RYBW 02021 · ΔE₀₀ 4.17 → 2.47</title>
+<path d="M0 139.42V145.77" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="139.42" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="145.77" r="3" fill="#00689b"/>
+<path fill="#da743f" d="M-7 168h14v22h-14z"/>
+<path fill="#dd6d47" d="M-7 190h14v22h-14z"/>
+<path fill="#d9673a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(465 0)">
+<title>RYBW 02010 · ΔE₀₀ 2.48 → 5.28</title>
+<path d="M0 145.73V135.3" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="145.73" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="135.3" r="3" fill="#00689b"/>
+<path fill="#e0a27f" d="M-7 168h14v22h-14z"/>
+<path fill="#e0a77f" d="M-7 190h14v22h-14z"/>
+<path fill="#df9c80" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(479 0)">
+<title>RYBW 02110 · ΔE₀₀ 3.65 → 6.96</title>
+<path d="M0 141.39V129.02" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="141.39" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="129.02" r="3" fill="#00689b"/>
+<path fill="#e0a07d" d="M-7 168h14v22h-14z"/>
+<path fill="#e3a87c" d="M-7 190h14v22h-14z"/>
+<path fill="#dd997e" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(493 0)">
+<title>RYBW 02211 · ΔE₀₀ 2.92 → 3.25</title>
+<path d="M0 144.09V142.86" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="144.09" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.86" r="3" fill="#00689b"/>
+<path fill="#db8d3f" d="M-7 168h14v22h-14z"/>
+<path fill="#da8c4d" d="M-7 190h14v22h-14z"/>
+<path fill="#d7803b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(507 0)">
+<title>RYBW 02201 · ΔE₀₀ 2.48 → 2.76</title>
+<path d="M0 145.74V144.69" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="145.74" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.69" r="3" fill="#00689b"/>
+<path fill="#db8f44" d="M-7 168h14v22h-14z"/>
+<path fill="#da8f50" d="M-7 190h14v22h-14z"/>
+<path fill="#d98541" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(521 0)">
+<title>RYBW 02321 · ΔE₀₀ 8.55 → 3.27</title>
+<path d="M0 123.1V142.78" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="123.1" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.78" r="3" fill="#00689b"/>
+<path fill="#92733f" d="M-7 168h14v22h-14z"/>
+<path fill="#7f5d32" d="M-7 190h14v22h-14z"/>
+<path fill="#85663a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(535 0)">
+<title>RYBW 02111 · ΔE₀₀ 1.53 → 4.21</title>
+<path d="M0 149.27V139.27" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="149.27" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="139.27" r="3" fill="#00689b"/>
+<path fill="#e19f3f" d="M-7 168h14v22h-14z"/>
+<path fill="#e4a44a" d="M-7 190h14v22h-14z"/>
+<path fill="#da953b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(549 0)">
+<title>RYBW 02011 · ΔE₀₀ 2.47 → 4.70</title>
+<path d="M0 145.79V137.45" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="145.79" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="137.45" r="3" fill="#00689b"/>
+<path fill="#e0a03f" d="M-7 168h14v22h-14z"/>
+<path fill="#e4a950" d="M-7 190h14v22h-14z"/>
+<path fill="#dc983b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(563 0)">
+<title>RYBW 02101 · ΔE₀₀ 2.26 → 4.66</title>
+<path d="M0 146.56V137.59" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="146.56" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="137.59" r="3" fill="#00689b"/>
+<path fill="#e0a044" d="M-7 168h14v22h-14z"/>
+<path fill="#e2a84d" d="M-7 190h14v22h-14z"/>
+<path fill="#dd9841" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(577 0)">
+<title>RYBW 02001 · ΔE₀₀ 2.65 → 4.63</title>
+<path d="M0 145.11V137.7" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="145.11" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="137.7" r="3" fill="#00689b"/>
+<path fill="#e0a247" d="M-7 168h14v22h-14z"/>
+<path fill="#e0aa53" d="M-7 190h14v22h-14z"/>
+<path fill="#df9c45" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(591 0)">
+<title>RYBW 02301 · ΔE₀₀ 3.66 → 3.44</title>
+<path d="M0 141.35V142.15" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="141.35" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.15" r="3" fill="#00689b"/>
+<path fill="#8a8f46" d="M-7 168h14v22h-14z"/>
+<path fill="#7d8738" d="M-7 190h14v22h-14z"/>
+<path fill="#8a8b43" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(605 0)">
+<title>RYBW 02131 · ΔE₀₀ 4.54 → 2.35</title>
+<path d="M0 138.06V146.22" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="138.06" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="146.22" r="3" fill="#00689b"/>
+<path fill="#757342" d="M-7 168h14v22h-14z"/>
+<path fill="#6d7739" d="M-7 190h14v22h-14z"/>
+<path fill="#75793d" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(619 0)">
+<title>RYBW 02031 · ΔE₀₀ 5.10 → 1.92</title>
+<path d="M0 135.97V147.83" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="135.97" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="147.83" r="3" fill="#00689b"/>
+<path fill="#757344" d="M-7 168h14v22h-14z"/>
+<path fill="#717c44" d="M-7 190h14v22h-14z"/>
+<path fill="#767b42" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(633 0)">
+<title>RYBW 02310 · ΔE₀₀ 3.93 → 5.63</title>
+<path d="M0 140.34V133.97" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="140.34" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="133.97" r="3" fill="#00689b"/>
+<path fill="#8a8f7e" d="M-7 168h14v22h-14z"/>
+<path fill="#878d72" d="M-7 190h14v22h-14z"/>
+<path fill="#8a8c7f" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(647 0)">
+<title>RYBW 02013 · ΔE₀₀ 28.00 → 1.87</title>
+<path d="M0 50.48V148" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="50.48" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="148" r="3" fill="#00689b"/>
+<path fill="#454172" d="M-7 168h14v22h-14z"/>
+<path fill="#656c62" d="M-7 190h14v22h-14z"/>
+<path fill="#62675f" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(661 0)">
+<title>RYBW 02313 · ΔE₀₀ 23.24 → 3.20</title>
+<path d="M0 68.24V143.06" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="68.24" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.06" r="3" fill="#00689b"/>
+<path fill="#404072" d="M-7 168h14v22h-14z"/>
+<path fill="#3d5a59" d="M-7 190h14v22h-14z"/>
+<path fill="#425a5d" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(675 0)">
+<title>RYBW 02130 · ΔE₀₀ 7.01 → 3.34</title>
+<path d="M0 128.84V142.55" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="128.84" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.55" r="3" fill="#00689b"/>
+<path fill="#6e7792" d="M-7 168h14v22h-14z"/>
+<path fill="#767e89" d="M-7 190h14v22h-14z"/>
+<path fill="#7e808a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(689 0)">
+<title>RYBW 02330 · ΔE₀₀ 3.67 → 3.29</title>
+<path d="M0 141.3V142.72" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="141.3" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="142.72" r="3" fill="#00689b"/>
+<path fill="#6c779a" d="M-7 168h14v22h-14z"/>
+<path fill="#617292" d="M-7 190h14v22h-14z"/>
+<path fill="#6b7892" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(703 0)">
+<title>RYBW 02300 · ΔE₀₀ 4.14 → 3.02</title>
+<path d="M0 139.54V143.73" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="139.54" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.73" r="3" fill="#00689b"/>
+<path fill="#8591a6" d="M-7 168h14v22h-14z"/>
+<path fill="#8d919e" d="M-7 190h14v22h-14z"/>
+<path fill="#9090a2" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(717 0)">
+<title>RYBW 02303 · ΔE₀₀ 10.00 → 1.03</title>
+<path d="M0 117.66V151.14" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="117.66" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="151.14" r="3" fill="#00689b"/>
+<path fill="#40408e" d="M-7 168h14v22h-14z"/>
+<path fill="#455e95" d="M-7 190h14v22h-14z"/>
+<path fill="#445d8e" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(731 0)">
+<title>RYBW 02030 · ΔE₀₀ 3.36 → 2.59</title>
+<path d="M0 142.45V145.33" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="142.45" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="145.33" r="3" fill="#00689b"/>
+<path fill="#6e779e" d="M-7 168h14v22h-14z"/>
+<path fill="#767d9b" d="M-7 190h14v22h-14z"/>
+<path fill="#7e819f" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(745 0)">
+<title>RYBW 02333 · ΔE₀₀ 4.97 → 1.69</title>
+<path d="M0 136.44V148.69" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="136.44" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="148.69" r="3" fill="#00689b"/>
+<path fill="#3f3f85" d="M-7 168h14v22h-14z"/>
+<path fill="#304476" d="M-7 190h14v22h-14z"/>
+<path fill="#37487a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(759 0)">
+<title>RYBW 02103 · ΔE₀₀ 15.91 → 1.73</title>
+<path d="M0 95.62V148.53" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="95.62" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="148.53" r="3" fill="#00689b"/>
+<path fill="#454184" d="M-7 168h14v22h-14z"/>
+<path fill="#676c87" d="M-7 190h14v22h-14z"/>
+<path fill="#626885" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(773 0)">
+<title>RYBW 02033 · ΔE₀₀ 7.45 → 1.58</title>
+<path d="M0 127.2V149.09" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="127.2" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="149.09" r="3" fill="#00689b"/>
+<path fill="#3f3f87" d="M-7 168h14v22h-14z"/>
+<path fill="#405493" d="M-7 190h14v22h-14z"/>
+<path fill="#3e518a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(787 0)">
+<title>RYBW 02003 · ΔE₀₀ 16.20 → 2.93</title>
+<path d="M0 94.53V144.04" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="94.53" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="144.04" r="3" fill="#00689b"/>
+<path fill="#454191" d="M-7 168h14v22h-14z"/>
+<path fill="#6c71a3" d="M-7 190h14v22h-14z"/>
+<path fill="#636a9b" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(801 0)">
+<title>RYBW 02233 · ΔE₀₀ 5.80 → 2.00</title>
+<path d="M0 133.36V147.54" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="133.36" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="147.54" r="3" fill="#00689b"/>
+<path fill="#3f3f7f" d="M-7 168h14v22h-14z"/>
+<path fill="#3c4064" d="M-7 190h14v22h-14z"/>
+<path fill="#3d456a" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(815 0)">
+<title>RYBW 02230 · ΔE₀₀ 7.08 → 3.06</title>
+<path d="M0 128.57V143.56" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="128.57" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.56" r="3" fill="#00689b"/>
+<path fill="#6e7792" d="M-7 168h14v22h-14z"/>
+<path fill="#747082" d="M-7 190h14v22h-14z"/>
+<path fill="#7d7487" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(829 0)">
+<title>RYBW 02203 · ΔE₀₀ 12.84 → 2.19</title>
+<path d="M0 107.08V146.81" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="107.08" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="146.81" r="3" fill="#00689b"/>
+<path fill="#444084" d="M-7 168h14v22h-14z"/>
+<path fill="#655b7f" d="M-7 190h14v22h-14z"/>
+<path fill="#615982" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(843 0)">
+<title>RYBW 02323 · ΔE₀₀ 12.17 → 4.70</title>
+<path d="M0 109.55V137.44" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="109.55" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="137.44" r="3" fill="#00689b"/>
+<path fill="#403f71" d="M-7 168h14v22h-14z"/>
+<path fill="#403648" d="M-7 190h14v22h-14z"/>
+<path fill="#433f56" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(857 0)">
+<title>RYBW 02223 · ΔE₀₀ 16.44 → 2.63</title>
+<path d="M0 93.64V145.19" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="93.64" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="145.19" r="3" fill="#00689b"/>
+<path fill="#443f71" d="M-7 168h14v22h-14z"/>
+<path fill="#5d384d" d="M-7 190h14v22h-14z"/>
+<path fill="#5f3e56" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(871 0)">
+<title>RYBW 02023 · ΔE₀₀ 17.10 → 3.11</title>
+<path d="M0 91.15V143.4" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="91.15" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="143.4" r="3" fill="#00689b"/>
+<path fill="#443f71" d="M-7 168h14v22h-14z"/>
+<path fill="#623a4f" d="M-7 190h14v22h-14z"/>
+<path fill="#614057" d="M-7 212h14v22h-14z"/>
+</g>
+<g transform="translate(885 0)">
+<title>RYBW 02123 · ΔE₀₀ 18.50 → 4.79</title>
+<path d="M0 85.93V137.13" stroke="#889bad" stroke-width="1.5"/>
+<circle cy="85.93" r="3.5" fill="white" stroke="#b04d14" stroke-width="1.8"/>
+<circle cy="137.13" r="3" fill="#00689b"/>
+<path fill="#443f71" d="M-7 168h14v22h-14z"/>
+<path fill="#623649" d="M-7 190h14v22h-14z"/>
+<path fill="#604056" d="M-7 212h14v22h-14z"/>
+</g>
+</g>
+</g>
+</svg>

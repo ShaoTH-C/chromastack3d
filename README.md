@@ -1,20 +1,50 @@
 <div align="center">
 
-<img src="public/icon-192.png" width="72" alt="">
+<img src="public/icon-192.png" width="64" alt="">
 
 # ChromaStack3D
 
 **A unified, photo-calibrated optical color engine for multi-material FDM printing.**
 
-Calibrate four spools from a photograph, preview color on flat prints, backlit panels and 3D sidewalls, then export a Bambu Studio 3MF project from your browser.
+Photograph one calibration card. Use the same four filament profiles to preview flat prints, backlit panels and 3D sidewalls, then export a Bambu Studio 3MF project from your browser.
 
-[Open ChromaStack3D](https://chromastack3d.com/) · [Calibration results](#what-calibration-changes) · [First print](#first-print) · [中文上手](#中文上手)
+[Open app](https://chromastack3d.com/) · [Results](#what-calibration-changes) · [First print](#first-print) · [中文](#中文上手)
 
 </div>
 
-![A printed card provides the color samples for reflection, transmission and sidewall predictions.](docs/calibration.svg)
+[![A hot-air balloon and its reflection above six separated color layers reconstructed from sliced G-code](docs/layers.webp)](https://chromastack3d.com/)
+
+*The top image shows the predicted print. The six layers below it were reconstructed from the slicer’s G-code.*
+
+## What calibration changes
+
+Each column shows one five-layer stack. Compare the **photo** in the middle with the predictions above and below it. When the blue dot sits below the orange ring, calibration reduced the color error (ΔE₀₀).
+
+![Across 56 front-lit stacks per board, mean color error fell from 9.83 to 2.81 for CMYW and from 6.51 to 3.13 for RYBW.](docs/calibration-swatches.svg)
+
+- **Cyan, magenta, yellow and white** (CMYW). Mean ΔE₀₀ fell from **9.83 to 2.81**. All 56 stacks improved.
+- **Red, yellow, blue and white** (RYBW). Mean ΔE₀₀ fell from **6.51 to 3.13**. Error fell for 36 stacks and rose for 20.
+
+Both sets use front-lit [ChromaPrint3D](https://github.com/Neroued/ChromaPrint3D) PLA Basic photographs. The 56 stacks per board were excluded from the card fit. Backlit panels and sidewalls need separate print checks.
+
+<details>
+<summary>How the comparison works and where calibration missed</summary>
+
+Each board used five 0.08 mm layers over 0.80 mm of white. The three colored spools started with estimates from their color and transmission distance. White started with its built-in profile from the same dataset. The 45-patch fit updated all four profiles.
+
+Eight of the 64 reference stacks on each board also appeared on the calibration card. The plots show the other 56. Each point above the dashed line is a stack whose error increased after calibration. The card and reference stacks come from the same dataset.
+
+![Scatter plots of color error before and after calibration, with equal scales and a diagonal for unchanged error.](docs/calibration-errors.svg)
+
+The RYBW stack with the biggest improvement was **white, red, white, yellow, blue**, read from the base up. Its ΔE₀₀ fell from 28.00 to 1.87. The largest increase was for **white, red, yellow, yellow, white**, from 3.65 to 6.96.
+
+[Calibration observations](src/lib/calibration/__tests__/fixtures/card-stacks.json) · [Reference stacks](src/lib/color/__tests__/fixtures/pla-basic-stacks.json) · [Reproduce the figures](docs/calibration.ts)
+
+</details>
 
 ## Calibrate your spools
+
+![A printed card provides the color samples for reflection, transmission and sidewall predictions.](docs/calibration.svg)
 
 1. Select Calibrate in the AMS panel or the mobile header. Print the card with a white base and three distinct colors. Keep the same slot order throughout.
 2. Lay the card on white paper in even daylight. Photograph all four corner marks with the flash off. Import the photo and check any patches flagged for glare or shadows.
@@ -22,30 +52,11 @@ Calibrate four spools from a photograph, preview color on flat prints, backlit p
 
 The four-spool card measures 115 × 60 mm. Each of the 45 patches has a known sequence of five layers. ChromaStack3D compares each patch with the nearby white border, then fits a Kubelka-Munk model of how each filament absorbs and scatters red, green and blue light. A known colored PLA Basic spool helps the fit account for the camera’s contrast and saturation.
 
-The photo measures the front face. The same filament profiles drive three predictions.
-
 | Print | How color is calculated |
 | --- | --- |
 | Flat print or relief | Light passes through the top layers, reflects off the material below and returns through the stack. |
 | Backlit panel | The solver estimates how much light passes through the stack relative to a white base. It can vary the backing thickness to adjust brightness. |
 | 3D model | Top faces use the flat-print model. Sidewalls use a repeating sequence of up to six layers, mixing optical coefficients in proportion to each filament’s share. |
-
-## What calibration changes
-
-This comparison uses two [ChromaPrint3D](https://github.com/Neroued/ChromaPrint3D) PLA Basic boards with a 0.80 mm white base. White started with its built-in profile from the same dataset. The three colors started with estimates from their color and transmission distance. The fit updated all four profiles.
-
-For each board, 45 stacks went into the fit. Eight of the 64 reference stacks also appeared on the calibration card. The plot shows the other 56. Each dot compares one stack before and after fitting. Lower ΔE₀₀ means a closer match to the photograph.
-
-![Mean front-lit color error fell from 9.83 to 2.81 for cyan, magenta, yellow and white, and from 6.51 to 3.13 for red, yellow, blue and white.](docs/calibration-errors.svg)
-
-| Filaments | Mean ΔE₀₀ before | Mean ΔE₀₀ after |
-| --- | ---: | ---: |
-| Cyan, magenta, yellow, white | 9.83 | 2.81 |
-| Red, yellow, blue, white | 6.51 | 3.13 |
-
-Error fell for all 56 CMYW stacks and for 36 of the 56 RYBW stacks. These figures describe front-lit samples from the same dataset. For a new material, a lamp or a curved wall, check a small print under the intended lighting.
-
-[Calibration observations](src/lib/calibration/__tests__/fixtures/card-stacks.json) · [Reference stacks](src/lib/color/__tests__/fixtures/pla-basic-stacks.json) · [Reproduce the figures](docs/calibration.ts)
 
 ## From a photograph to a print
 
@@ -63,10 +74,6 @@ With four spools and six layers there are 4,096 possible sequences. Start with a
 3. Export the 3MF. In Bambu Studio, **open it as a project** to keep the material assignments, layer height and flushing settings.
 4. Slice and check the layer preview, wipe tower and AMS mapping before sending the job.
 
-![Six color layers reconstructed from the G-code of an example print](docs/layers.webp)
-
-*An example sliced into six color layers. The composite is at the top. Each sheet below shows the filament laid down at that height.*
-
 <details>
 <summary>Printer profiles and limits</summary>
 
@@ -83,7 +90,11 @@ Two layers each of magenta, cyan and yellow can give you an olive green or a mut
 
 ![From calibrated filament profiles to a 3MF. Reversing MMCCYY to YYCCMM changes the predicted face from #829C3D to #9B5580.](docs/stack-order.svg)
 
-The image solver ranks a shortlist of candidate stacks using CIEDE2000 color difference, hue shifts and the number of layers and filament bands. For a model, it keeps the original mesh and adds slicer modifiers for the material assignments.
+The image solver ranks candidate stacks by CIEDE2000 color difference, hue shifts, layer count and the number of filament bands.
+
+## Color on 3D models
+
+On the vase below, each recipe has two previews. The top face depends on layer order. The sidewall depends on how often each filament appears. The exported 3MF keeps the original mesh and adds slicer modifiers for material assignments.
 
 ![A textured vase in the model preview](docs/mesh.webp)
 
@@ -109,7 +120,7 @@ npm ci
 npm run dev
 ```
 
-Open [localhost:5173](http://localhost:5173). Run `npm test` for the test suite and `npm run build` to type-check and build the static site in `dist/`. Recreate the calibration diagram and comparison with `npm exec --offline -- jiti docs/calibration.ts`. The separate stock-profile plot uses `npm exec --offline -- jiti docs/color-measurements.ts`.
+Open [localhost:5173](http://localhost:5173). Run `npm test` for the test suite and `npm run build` to type-check and build the static site in `dist/`. Recreate the card diagram, color strips and error plots with `npm exec --offline -- jiti docs/calibration.ts`. The separate stock-profile plot uses `npm exec --offline -- jiti docs/color-measurements.ts`.
 
 The [architecture notes](ARCHITECTURE.md) cover the worker boundaries, color solver and export formats.
 
