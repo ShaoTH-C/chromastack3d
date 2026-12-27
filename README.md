@@ -12,7 +12,7 @@ Photograph one calibration card. Use the same four filament profiles to preview 
 
 </div>
 
-[![A hot-air balloon and its reflection above six separated color layers reconstructed from sliced G-code](docs/layers.webp)](https://chromastack3d.com/)
+[![Balloon layers](docs/layers.webp)](https://chromastack3d.com/)
 
 *The top image shows the predicted print. The six layers below it were reconstructed from the slicer’s G-code.*
 
@@ -20,7 +20,7 @@ Photograph one calibration card. Use the same four filament profiles to preview 
 
 Each column shows one five-layer stack. Compare the **photo** in the middle with the predictions above and below it. When the blue dot sits below the orange ring, calibration reduced the color error (ΔE₀₀).
 
-![Across 56 front-lit stacks per board, mean color error fell from 9.83 to 2.81 for CMYW and from 6.51 to 3.13 for RYBW.](docs/calibration-swatches.svg)
+![Filament swatches](docs/calibration-swatches.svg)
 
 - **Cyan, magenta, yellow and white** (CMYW). Mean ΔE₀₀ fell from **9.83 to 2.81**. All 56 stacks improved.
 - **Red, yellow, blue and white** (RYBW). Mean ΔE₀₀ fell from **6.51 to 3.13**. Error fell for 36 stacks and rose for 20.
@@ -34,7 +34,7 @@ Each board used five 0.08 mm layers over 0.80 mm of white. The three colored spo
 
 Eight of the 64 reference stacks on each board also appeared on the calibration card. The plots show the other 56. Each point above the dashed line is a stack whose error increased after calibration. The card and reference stacks come from the same dataset.
 
-![Scatter plots of color error before and after calibration, with equal scales and a diagonal for unchanged error.](docs/calibration-errors.svg)
+![Calibration error](docs/calibration-errors.svg)
 
 The RYBW stack with the biggest improvement was **white, red, white, yellow, blue**, read from the base up. Its ΔE₀₀ fell from 28.00 to 1.87. The largest increase was for **white, red, yellow, yellow, white**, from 3.65 to 6.96.
 
@@ -44,7 +44,7 @@ The RYBW stack with the biggest improvement was **white, red, white, yellow, blu
 
 ## Calibrate your spools
 
-![A printed card provides the color samples for reflection, transmission and sidewall predictions.](docs/calibration.svg)
+![Card calibration](docs/calibration.svg)
 
 1. Select Calibrate in the AMS panel or the mobile header. Print the card with a white base and three distinct colors. Keep the same slot order throughout.
 2. Lay the card on white paper in even daylight. Photograph all four corner marks with the flash off. Import the photo and check any patches flagged for glare or shadows.
@@ -62,7 +62,7 @@ The four-spool card measures 115 × 60 mm. Each of the 45 patches has a known se
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/demo-light.webp">
-  <img src="docs/demo.webp" width="900" alt="Compare a photograph with the predicted print, adjust the relief and rotate the result in 3D.">
+  <img src="docs/demo.webp" width="900" alt="Print preview">
 </picture>
 
 With four spools and six layers there are 4,096 possible sequences. Start with a photo, a target color or a textured model. You can replace colors, save recipes, share links and export a PDF. Images and geometry stay in the browser. Once the site finishes caching its assets, you can work offline.
@@ -88,7 +88,9 @@ With four spools and six layers there are 4,096 possible sequences. Start with a
 
 Two layers each of magenta, cyan and yellow can give you an olive green or a muted purple. The example below uses the same white base and the same amount of each filament. Only the order changes.
 
-![From calibrated filament profiles to a 3MF. Reversing MMCCYY to YYCCMM changes the predicted face from #829C3D to #9B5580.](docs/stack-order.svg)
+![Layer order](docs/stack-order.svg)
+
+*Reversing `MMCCYY` to `YYCCMM` changes the predicted color from `#829C3D` to `#9B5580`.*
 
 The image solver ranks candidate stacks by CIEDE2000 color difference, hue shifts, layer count and the number of filament bands.
 
@@ -96,14 +98,14 @@ The image solver ranks candidate stacks by CIEDE2000 color difference, hue shift
 
 On the vase below, each recipe has two previews. The top face depends on layer order. The sidewall depends on how often each filament appears. The exported 3MF keeps the original mesh and adds slicer modifiers for material assignments.
 
-![A textured vase in the model preview](docs/mesh.webp)
+![Vase preview](docs/mesh.webp)
 
 <details open>
 <summary>How closely do the built-in profiles fit the original 192 samples?</summary>
 
 The plot compares predictions with 192 photographed patches from [ChromaPrint3D](https://github.com/Neroued/ChromaPrint3D). Each board contributes 64 stacks of five 0.08 mm layers over 0.80 mm of white PLA. The diagonal on the left indicates matching lightness. On the right, read up from a color error to see the fraction of patches at or below it.
 
-![Photographed versus predicted lightness and cumulative CIEDE2000 error for three PLA Basic calibration boards](docs/color-measurements.svg)
+![PLA measurements](docs/color-measurements.svg)
 
 Mean ΔE₀₀ was 2.37 for CMYW, 2.90 for RYBW and 4.43 for the eight-color reference board. The boards contributed to the model fit, so these values describe agreement with the fitting data. They do not measure accuracy on a new spool or printer.
 
